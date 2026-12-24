@@ -1,0 +1,801 @@
+Order ID,Order Date,Customer ID,City,Category,Product,Sales Channel,Payment Method,Quantity,Unit Price,Discount,Sales,Cost,Profit,Order Status,Delivery Days
+ECO-00243,2025-01-01,CUST-0042,Chennai,Beauty,Sunscreen,Mobile App,Cash on Delivery,5,3947,0.2,15788.0,12453.68,3334.32,Delivered,3
+ECO-00169,2025-01-01,CUST-0232,Chennai,Beauty,Moisturizer,Marketplace,Net Banking,4,1660,0.25,4980.0,3833.2,1146.8,Cancelled,2
+ECO-00534,2025-01-02,CUST-0079,Pune,Home,Bedsheet,Website,Credit Card,4,2785,0.05,10583.0,9084.67,1498.33,Delivered,4
+ECO-00415,2025-01-07,CUST-0250,Kolkata,Sports,Football,Marketplace,Net Banking,4,6982,0.05,26531.6,20194.19,6337.41,Delivered,7
+ECO-00433,2025-01-07,CUST-0099,Thane,Electronics,Smartphone,Store,Credit Card,5,53966,0.1,242847.0,182782.98,60064.02,Cancelled,4
+ECO-00278,2025-01-07,CUST-0101,Nagpur,Home,Cookware,Store,Debit Card,2,6339,0.1,11410.2,8104.75,3305.45,Returned,6
+ECO-00065,2025-01-09,CUST-0154,Thane,Electronics,Laptop,Mobile App,UPI,2,37540,0.2,60064.0,46049.67,14014.33,Delivered,6
+ECO-00074,2025-01-09,CUST-0086,Delhi,Electronics,Tablet,Website,Cash on Delivery,3,15710,0.25,35347.5,26987.86,8359.64,Delivered,1
+ECO-00131,2025-01-11,CUST-0147,Kolkata,Sports,Football,Store,Debit Card,3,774,0.2,1857.6,1568.82,288.78,Delivered,6
+ECO-00545,2025-01-11,CUST-0162,Delhi,Fashion,T-Shirt,Marketplace,Debit Card,4,7762,0.25,23286.0,18147.94,5138.06,Delivered,2
+ECO-00226,2025-01-12,CUST-0161,Delhi,Fashion,Sneakers,Marketplace,Debit Card,1,8034,0.05,7632.3,5667.3,1965.0,Delivered,1
+ECO-00644,2025-01-12,CUST-0032,Bengaluru,Electronics,Headphones,Marketplace,Cash on Delivery,5,52007,0.2,208028.0,200082.13,7945.87,Cancelled,5
+ECO-00166,2025-01-14,CUST-0186,Hyderabad,Beauty,Face Wash,Marketplace,Cash on Delivery,3,6215,0.1,16780.5,14398.21,2382.29,Cancelled,1
+ECO-00084,2025-01-15,CUST-0054,Delhi,Beauty,Perfume,Marketplace,UPI,1,5733,0.05,5446.35,3514.31,1932.04,Delivered,5
+ECO-00486,2025-01-16,CUST-0207,Thane,Electronics,Smartwatch,Store,Credit Card,2,17579,0.25,26368.5,21063.38,5305.12,Delivered,8
+ECO-00305,2025-01-16,CUST-0071,Mumbai,Electronics,Smartwatch,Website,Net Banking,2,41805,0.0,83610.0,65517.2,18092.8,Delivered,7
+ECO-00493,2025-01-16,CUST-0178,Thane,Beauty,Moisturizer,Marketplace,Debit Card,1,3607,0.2,2885.6,3035.08,-149.48,Cancelled,8
+ECO-00400,2025-01-16,CUST-0073,Pune,Sports,Football,Website,UPI,1,7178,0.05,6819.1,5412.93,1406.17,Returned,4
+ECO-00264,2025-01-17,CUST-0169,Chennai,Home,Blender,Mobile App,Cash on Delivery,5,2080,0.1,9360.0,7945.22,1414.78,Delivered,4
+ECO-00510,2025-01-18,CUST-0071,Kolkata,Electronics,Tablet,Store,Debit Card,1,28045,0.15,23838.25,17113.21,6725.04,Delivered,2
+ECO-00329,2025-01-18,CUST-0133,Hyderabad,Home,Cookware,Marketplace,Net Banking,4,1723,0.05,6547.4,4686.55,1860.85,Delivered,7
+ECO-00149,2025-01-18,CUST-0099,Hyderabad,Home,Blender,Store,Cash on Delivery,4,8839,0.1,31820.4,25699.82,6120.58,Delivered,6
+ECO-00015,2025-01-19,CUST-0004,Bengaluru,Beauty,Shampoo,Marketplace,UPI,1,1046,0.1,941.4,732.31,209.09,Delivered,1
+ECO-00503,2025-01-22,CUST-0248,Pune,Sports,Cricket Bat,Store,Cash on Delivery,5,1146,0.25,4297.5,3199.54,1097.96,Delivered,1
+ECO-00463,2025-01-23,CUST-0159,Chennai,Fashion,Jacket,Mobile App,Debit Card,3,2080,0.25,4680.0,5272.48,-592.48,Delivered,1
+ECO-00689,2025-01-24,CUST-0191,Bengaluru,Beauty,Sunscreen,Website,Cash on Delivery,5,3588,0.1,16146.0,10440.6,5705.4,Returned,5
+ECO-00291,2025-01-26,CUST-0167,Mumbai,Electronics,Tablet,Website,UPI,5,38924,0.15,165427.0,151622.33,13804.67,Delivered,5
+ECO-00770,2025-01-26,CUST-0167,Delhi,Electronics,Laptop,Marketplace,UPI,5,59784,0.2,239136.0,212519.45,26616.55,Shipped,7
+ECO-00021,2025-01-28,CUST-0008,Thane,Electronics,Headphones,Marketplace,Net Banking,3,4774,0.2,11457.6,8180.05,3277.55,Cancelled,7
+ECO-00385,2025-01-29,CUST-0150,Mumbai,Electronics,Headphones,Website,Net Banking,5,10108,0.05,48013.0,36594.12,11418.88,Delivered,4
+ECO-00148,2025-01-29,CUST-0158,Thane,Beauty,Perfume,Website,Cash on Delivery,2,7166,0.05,13615.4,9660.65,3954.75,Returned,7
+ECO-00150,2025-01-30,CUST-0027,Nagpur,Home,Cookware,Website,Debit Card,5,662,0.1,2979.0,2024.77,954.23,Delivered,2
+ECO-00599,2025-01-30,CUST-0236,Pune,Home,Blender,Marketplace,Cash on Delivery,4,1392,0.0,5568.0,4542.44,1025.56,Cancelled,3
+ECO-00749,2025-01-30,CUST-0134,Chennai,Fashion,Handbag,Marketplace,Cash on Delivery,5,1196,0.25,4485.0,3488.21,996.79,Returned,1
+ECO-00104,2025-02-02,CUST-0130,Pune,Beauty,Moisturizer,Mobile App,UPI,2,3932,0.05,7470.8,4825.22,2645.58,Returned,5
+ECO-00449,2025-02-02,CUST-0167,Delhi,Electronics,Tablet,Mobile App,Credit Card,2,25619,0.2,40990.4,28285.7,12704.7,Delivered,5
+ECO-00739,2025-02-02,CUST-0102,Kolkata,Home,Cookware,Store,Net Banking,5,8873,0.05,42146.75,32339.26,9807.49,Shipped,4
+ECO-00113,2025-02-03,CUST-0156,Thane,Beauty,Face Wash,Store,Debit Card,3,7347,0.25,16530.75,17894.14,-1363.39,Cancelled,7
+ECO-00276,2025-02-04,CUST-0155,Nashik,Sports,Football,Marketplace,Net Banking,3,5047,0.0,15141.0,10447.01,4693.99,Delivered,1
+ECO-00347,2025-02-07,CUST-0115,Nashik,Electronics,Smartphone,Store,Credit Card,1,6571,0.05,6242.45,4720.23,1522.22,Cancelled,4
+ECO-00245,2025-02-08,CUST-0009,Thane,Fashion,Jeans,Mobile App,Cash on Delivery,5,5989,0.2,23956.0,17282.48,6673.52,Delivered,5
+ECO-00052,2025-02-09,CUST-0230,Hyderabad,Fashion,Sneakers,Marketplace,Debit Card,1,4269,0.15,3628.65,2522.94,1105.71,Delivered,4
+ECO-00536,2025-02-10,CUST-0213,Chennai,Beauty,Sunscreen,Store,Net Banking,5,6321,0.15,26864.25,22171.54,4692.71,Delivered,5
+ECO-00588,2025-02-10,CUST-0061,Bengaluru,Electronics,Laptop,Store,UPI,4,32658,0.1,117568.8,88469.48,29099.32,Shipped,4
+ECO-00320,2025-02-12,CUST-0022,Nashik,Electronics,Smartwatch,Marketplace,Credit Card,4,25826,0.25,77478.0,64612.01,12865.99,Delivered,1
+ECO-00290,2025-02-12,CUST-0012,Chennai,Beauty,Face Wash,Mobile App,Cash on Delivery,1,2290,0.25,1717.5,1498.9,218.6,Delivered,7
+ECO-00046,2025-02-13,CUST-0081,Delhi,Sports,Cricket Bat,Mobile App,Net Banking,5,3242,0.1,14589.0,9738.59,4850.41,Delivered,4
+ECO-00636,2025-02-15,CUST-0154,Hyderabad,Sports,Dumbbells,Store,Cash on Delivery,1,4746,0.05,4508.7,3803.99,704.71,Delivered,6
+ECO-00035,2025-02-15,CUST-0231,Kolkata,Sports,Yoga Mat,Store,Credit Card,3,7965,0.1,21505.5,14420.09,7085.41,Shipped,4
+ECO-00722,2025-02-17,CUST-0085,Nagpur,Fashion,Handbag,Marketplace,Debit Card,2,5907,0.05,11223.3,6851.42,4371.88,Returned,7
+ECO-00099,2025-02-18,CUST-0189,Thane,Electronics,Tablet,Marketplace,UPI,4,38511,0.15,130937.4,88839.54,42097.86,Delivered,1
+ECO-00533,2025-02-18,CUST-0136,Chennai,Beauty,Shampoo,Mobile App,UPI,5,7281,0.15,30944.25,26190.58,4753.67,Delivered,2
+ECO-00168,2025-02-18,CUST-0159,Hyderabad,Electronics,Smartphone,Marketplace,Net Banking,4,28376,0.25,85128.0,77853.31,7274.69,Returned,2
+ECO-00076,2025-02-18,CUST-0249,Nashik,Sports,Cricket Bat,Website,Debit Card,5,5715,0.1,25717.5,20155.99,5561.51,Delivered,8
+ECO-00712,2025-02-18,CUST-0046,Bengaluru,Beauty,Face Wash,Mobile App,UPI,2,7990,0.25,11985.0,13442.24,-1457.24,Returned,4
+ECO-00794,2025-02-19,CUST-0227,Pune,Fashion,Jacket,Marketplace,Cash on Delivery,2,5943,0.25,8914.5,8750.71,163.79,Cancelled,3
+ECO-00373,2025-02-19,CUST-0107,Thane,Beauty,Sunscreen,Website,Debit Card,3,3313,0.05,9442.05,6052.05,3390.0,Returned,4
+ECO-00256,2025-02-21,CUST-0149,Nagpur,Fashion,Jeans,Website,UPI,3,7920,0.1,21384.0,13809.24,7574.76,Delivered,5
+ECO-00071,2025-02-21,CUST-0046,Nashik,Home,Lamp,Marketplace,Credit Card,3,2339,0.15,5964.45,5371.29,593.16,Returned,8
+ECO-00563,2025-02-22,CUST-0038,Hyderabad,Fashion,Jacket,Mobile App,Cash on Delivery,4,2055,0.2,6576.0,4716.11,1859.89,Delivered,3
+ECO-00417,2025-02-23,CUST-0081,Nashik,Beauty,Perfume,Store,Net Banking,3,4334,0.25,9751.5,9624.83,126.67,Delivered,2
+ECO-00705,2025-02-24,CUST-0226,Kolkata,Beauty,Shampoo,Marketplace,UPI,4,7931,0.25,23793.0,22633.01,1159.99,Returned,4
+ECO-00546,2025-02-25,CUST-0236,Pune,Beauty,Sunscreen,Store,Credit Card,4,3323,0.15,11298.2,8184.07,3114.13,Delivered,7
+ECO-00050,2025-02-25,CUST-0181,Bengaluru,Sports,Running Shoes,Mobile App,Debit Card,4,8019,0.1,28868.4,26651.65,2216.75,Delivered,1
+ECO-00754,2025-02-26,CUST-0168,Delhi,Electronics,Laptop,Store,Cash on Delivery,1,19942,0.05,18944.9,15241.61,3703.29,Returned,8
+ECO-00788,2025-02-27,CUST-0054,Hyderabad,Electronics,Smartwatch,Store,UPI,2,6029,0.15,10249.3,8714.41,1534.89,Delivered,7
+ECO-00013,2025-02-28,CUST-0035,Kolkata,Home,Cookware,Marketplace,Credit Card,2,8328,0.25,12492.0,9514.64,2977.36,Returned,2
+ECO-00556,2025-03-01,CUST-0140,Hyderabad,Beauty,Perfume,Store,Net Banking,4,857,0.0,3428.0,2550.9,877.1,Delivered,7
+ECO-00631,2025-03-02,CUST-0063,Pune,Home,Storage Rack,Website,Debit Card,1,7070,0.2,5656.0,4478.31,1177.69,Delivered,4
+ECO-00591,2025-03-04,CUST-0237,Nashik,Electronics,Smartphone,Mobile App,UPI,1,22400,0.1,20160.0,13845.95,6314.05,Shipped,6
+ECO-00413,2025-03-04,CUST-0027,Chennai,Home,Storage Rack,Marketplace,Net Banking,4,6810,0.0,27240.0,19853.8,7386.2,Delivered,7
+ECO-00439,2025-03-05,CUST-0121,Thane,Electronics,Laptop,Marketplace,UPI,3,21174,0.1,57169.8,43359.82,13809.98,Delivered,3
+ECO-00120,2025-03-05,CUST-0170,Kolkata,Home,Cookware,Mobile App,UPI,5,6065,0.1,27292.5,19574.64,7717.86,Delivered,6
+ECO-00565,2025-03-06,CUST-0131,Hyderabad,Beauty,Moisturizer,Marketplace,Cash on Delivery,2,7211,0.0,14422.0,8741.98,5680.02,Delivered,7
+ECO-00094,2025-03-07,CUST-0145,Nashik,Sports,Yoga Mat,Mobile App,Debit Card,1,3523,0.05,3346.85,2555.79,791.06,Cancelled,7
+ECO-00443,2025-03-07,CUST-0032,Thane,Beauty,Moisturizer,Store,Net Banking,1,4292,0.25,3219.0,3470.08,-251.08,Shipped,2
+ECO-00667,2025-03-07,CUST-0010,Delhi,Electronics,Smartphone,Marketplace,UPI,3,22499,0.25,50622.75,48215.97,2406.78,Cancelled,5
+ECO-00736,2025-03-08,CUST-0029,Mumbai,Beauty,Perfume,Mobile App,Net Banking,2,1876,0.1,3376.8,2585.41,791.39,Shipped,3
+ECO-00130,2025-03-08,CUST-0227,Kolkata,Fashion,Jeans,Mobile App,Net Banking,4,749,0.1,2696.4,2001.39,695.01,Shipped,4
+ECO-00523,2025-03-08,CUST-0099,Chennai,Home,Cookware,Marketplace,Debit Card,4,433,0.0,1732.0,1209.91,522.09,Shipped,7
+ECO-00670,2025-03-09,CUST-0174,Thane,Electronics,Tablet,Marketplace,Credit Card,5,21962,0.15,93338.5,70021.25,23317.25,Shipped,1
+ECO-00713,2025-03-09,CUST-0162,Thane,Electronics,Smartwatch,Mobile App,Cash on Delivery,3,21632,0.2,51916.8,53850.81,-1934.01,Returned,7
+ECO-00649,2025-03-11,CUST-0142,Delhi,Home,Lamp,Store,Debit Card,2,8038,0.1,14468.4,12351.2,2117.2,Delivered,2
+ECO-00572,2025-03-14,CUST-0016,Hyderabad,Home,Storage Rack,Marketplace,Debit Card,4,6207,0.0,24828.0,16740.13,8087.87,Delivered,5
+ECO-00468,2025-03-15,CUST-0069,Nagpur,Sports,Dumbbells,Website,Cash on Delivery,5,6932,0.2,27728.0,25773.05,1954.95,Delivered,6
+ECO-00039,2025-03-16,CUST-0039,Thane,Electronics,Smartphone,Store,Net Banking,2,32484,0.0,64968.0,48126.87,16841.13,Delivered,3
+ECO-00054,2025-03-16,CUST-0127,Pune,Electronics,Smartphone,Marketplace,Cash on Delivery,5,12584,0.25,47190.0,35555.43,11634.57,Delivered,8
+ECO-00337,2025-03-17,CUST-0141,Nashik,Electronics,Smartphone,Store,Net Banking,4,32132,0.0,128528.0,78649.19,49878.81,Delivered,4
+ECO-00539,2025-03-19,CUST-0230,Mumbai,Sports,Football,Store,Debit Card,4,3970,0.05,15086.0,9662.36,5423.64,Delivered,4
+ECO-00605,2025-03-20,CUST-0111,Hyderabad,Fashion,Jacket,Mobile App,Credit Card,2,1756,0.0,3512.0,2816.08,695.92,Delivered,8
+ECO-00255,2025-03-20,CUST-0168,Nagpur,Fashion,Jeans,Mobile App,Net Banking,4,5092,0.0,20368.0,16038.42,4329.58,Cancelled,1
+ECO-00383,2025-03-21,CUST-0248,Delhi,Electronics,Laptop,Marketplace,Debit Card,3,14183,0.0,42549.0,24917.93,17631.07,Delivered,6
+ECO-00773,2025-03-21,CUST-0058,Pune,Electronics,Headphones,Website,Cash on Delivery,4,59975,0.15,203915.0,138956.15,64958.85,Returned,8
+ECO-00286,2025-03-22,CUST-0042,Bengaluru,Sports,Dumbbells,Website,UPI,3,5689,0.2,13653.6,10967.6,2686.0,Cancelled,5
+ECO-00059,2025-03-25,CUST-0108,Nagpur,Fashion,Handbag,Store,Credit Card,2,3707,0.25,5560.5,4410.19,1150.31,Shipped,3
+ECO-00412,2025-03-26,CUST-0149,Nagpur,Beauty,Sunscreen,Marketplace,Cash on Delivery,1,1658,0.25,1243.5,1281.64,-38.14,Cancelled,3
+ECO-00714,2025-03-28,CUST-0077,Hyderabad,Electronics,Laptop,Marketplace,Credit Card,3,10033,0.15,25584.15,24324.31,1259.84,Delivered,7
+ECO-00716,2025-03-28,CUST-0242,Kolkata,Home,Storage Rack,Website,Cash on Delivery,3,4952,0.0,14856.0,8859.9,5996.1,Returned,5
+ECO-00791,2025-03-29,CUST-0182,Delhi,Sports,Cricket Bat,Website,Debit Card,4,6948,0.05,26402.4,19889.57,6512.83,Delivered,7
+ECO-00603,2025-03-30,CUST-0016,Bengaluru,Beauty,Face Wash,Store,UPI,1,2595,0.05,2465.25,1927.87,537.38,Delivered,3
+ECO-00681,2025-03-31,CUST-0110,Kolkata,Electronics,Laptop,Store,UPI,5,48873,0.05,232146.75,205506.62,26640.13,Returned,3
+ECO-00397,2025-03-31,CUST-0203,Bengaluru,Electronics,Tablet,Store,Debit Card,4,19202,0.1,69127.2,55776.76,13350.44,Delivered,6
+ECO-00441,2025-04-01,CUST-0014,Delhi,Beauty,Perfume,Mobile App,Debit Card,4,8427,0.1,30337.2,20250.34,10086.86,Cancelled,2
+ECO-00097,2025-04-03,CUST-0219,Pune,Electronics,Smartphone,Store,UPI,3,7268,0.0,21804.0,17623.11,4180.89,Cancelled,1
+ECO-00738,2025-04-06,CUST-0101,Mumbai,Fashion,Jeans,Mobile App,Debit Card,5,7293,0.05,34641.75,29172.83,5468.92,Returned,7
+ECO-00748,2025-04-06,CUST-0214,Bengaluru,Beauty,Sunscreen,Store,Net Banking,5,775,0.0,3875.0,2503.32,1371.68,Delivered,1
+ECO-00188,2025-04-07,CUST-0107,Kolkata,Home,Storage Rack,Store,UPI,2,8212,0.0,16424.0,13131.08,3292.92,Delivered,2
+ECO-00345,2025-04-07,CUST-0002,Hyderabad,Fashion,Sneakers,Marketplace,Debit Card,4,3863,0.15,13134.2,9156.91,3977.29,Delivered,3
+ECO-00129,2025-04-08,CUST-0214,Nagpur,Fashion,Handbag,Store,Net Banking,4,7752,0.0,31008.0,24984.12,6023.88,Delivered,6
+ECO-00666,2025-04-09,CUST-0153,Bengaluru,Beauty,Moisturizer,Mobile App,UPI,3,6306,0.05,17972.1,13772.82,4199.28,Returned,7
+ECO-00222,2025-04-11,CUST-0172,Thane,Fashion,Jacket,Website,Debit Card,2,8134,0.25,12201.0,10932.47,1268.53,Delivered,7
+ECO-00662,2025-04-11,CUST-0146,Hyderabad,Electronics,Tablet,Mobile App,Debit Card,1,37669,0.2,30135.2,26853.52,3281.68,Delivered,1
+ECO-00098,2025-04-14,CUST-0105,Chennai,Home,Blender,Mobile App,UPI,5,6845,0.25,25668.75,21885.85,3782.9,Shipped,5
+ECO-00202,2025-04-16,CUST-0033,Kolkata,Home,Storage Rack,Mobile App,Debit Card,2,6956,0.0,13912.0,8851.14,5060.86,Cancelled,4
+ECO-00229,2025-04-17,CUST-0178,Chennai,Sports,Dumbbells,Marketplace,UPI,1,6002,0.25,4501.5,3638.28,863.22,Delivered,3
+ECO-00775,2025-04-17,CUST-0108,Thane,Sports,Yoga Mat,Store,UPI,2,2200,0.15,3740.0,2637.29,1102.71,Returned,4
+ECO-00201,2025-04-18,CUST-0159,Nashik,Home,Blender,Marketplace,Net Banking,2,7846,0.05,14907.4,10074.88,4832.52,Returned,7
+ECO-00658,2025-04-18,CUST-0018,Thane,Electronics,Laptop,Marketplace,Cash on Delivery,1,57894,0.1,52104.6,37818.15,14286.45,Cancelled,3
+ECO-00077,2025-04-19,CUST-0011,Delhi,Home,Storage Rack,Marketplace,Cash on Delivery,5,7141,0.15,30349.25,23826.52,6522.73,Delivered,1
+ECO-00762,2025-04-19,CUST-0006,Pune,Sports,Football,Website,Debit Card,3,2368,0.0,7104.0,4336.37,2767.63,Delivered,4
+ECO-00319,2025-04-22,CUST-0090,Delhi,Beauty,Shampoo,Marketplace,Net Banking,2,8138,0.05,15462.2,12269.39,3192.81,Delivered,4
+ECO-00537,2025-04-23,CUST-0017,Hyderabad,Electronics,Laptop,Website,Cash on Delivery,3,46881,0.05,133610.85,91322.58,42288.27,Delivered,2
+ECO-00711,2025-04-23,CUST-0179,Bengaluru,Electronics,Tablet,Mobile App,Cash on Delivery,4,21744,0.05,82627.2,54497.13,28130.07,Shipped,5
+ECO-00184,2025-04-23,CUST-0206,Chennai,Home,Bedsheet,Mobile App,Net Banking,1,5554,0.05,5276.3,3608.32,1667.98,Delivered,1
+ECO-00571,2025-04-24,CUST-0180,Mumbai,Home,Lamp,Store,Net Banking,4,7014,0.15,23847.6,16369.42,7478.18,Returned,8
+ECO-00483,2025-04-27,CUST-0197,Nashik,Beauty,Face Wash,Store,Debit Card,4,8691,0.15,29549.4,26741.17,2808.23,Delivered,7
+ECO-00310,2025-04-27,CUST-0197,Hyderabad,Fashion,Sneakers,Marketplace,Credit Card,2,6538,0.05,12422.2,9940.25,2481.95,Returned,4
+ECO-00560,2025-04-30,CUST-0075,Bengaluru,Electronics,Headphones,Store,Cash on Delivery,3,19892,0.1,53708.4,38262.88,15445.52,Delivered,1
+ECO-00164,2025-05-01,CUST-0130,Bengaluru,Electronics,Tablet,Marketplace,Net Banking,1,5351,0.05,5083.45,3728.08,1355.37,Delivered,4
+ECO-00147,2025-05-02,CUST-0074,Chennai,Beauty,Shampoo,Marketplace,Debit Card,4,620,0.25,1860.0,1874.13,-14.13,Delivered,1
+ECO-00401,2025-05-02,CUST-0141,Hyderabad,Sports,Running Shoes,Mobile App,UPI,5,4840,0.25,18150.0,15448.63,2701.37,Delivered,5
+ECO-00010,2025-05-03,CUST-0039,Nashik,Electronics,Laptop,Website,Credit Card,1,41083,0.15,34920.55,24495.5,10425.05,Delivered,8
+ECO-00710,2025-05-04,CUST-0206,Chennai,Beauty,Shampoo,Website,Credit Card,4,5806,0.15,19740.4,16731.98,3008.42,Returned,7
+ECO-00331,2025-05-05,CUST-0209,Pune,Sports,Cricket Bat,Website,Net Banking,5,5384,0.05,25574.0,20120.16,5453.84,Cancelled,7
+ECO-00004,2025-05-05,CUST-0216,Thane,Fashion,T-Shirt,Mobile App,Cash on Delivery,1,6700,0.15,5695.0,4963.35,731.65,Cancelled,2
+ECO-00263,2025-05-05,CUST-0060,Nagpur,Sports,Football,Website,Credit Card,1,6103,0.25,4577.25,3955.53,621.72,Delivered,2
+ECO-00494,2025-05-05,CUST-0108,Thane,Sports,Football,Store,Credit Card,5,4981,0.2,19924.0,14043.37,5880.63,Delivered,2
+ECO-00607,2025-05-08,CUST-0074,Pune,Beauty,Perfume,Store,UPI,2,1226,0.15,2084.2,1485.26,598.94,Delivered,1
+ECO-00498,2025-05-08,CUST-0091,Bengaluru,Sports,Football,Website,Net Banking,4,598,0.05,2272.4,1718.76,553.64,Shipped,2
+ECO-00597,2025-05-09,CUST-0026,Thane,Fashion,Jacket,Mobile App,Net Banking,5,5123,0.15,21772.75,17325.0,4447.75,Delivered,6
+ECO-00322,2025-05-10,CUST-0217,Nashik,Fashion,Jeans,Store,Cash on Delivery,4,956,0.25,2868.0,2743.68,124.32,Delivered,8
+ECO-00318,2025-05-10,CUST-0129,Pune,Sports,Running Shoes,Marketplace,Net Banking,4,3986,0.2,12755.2,11191.53,1563.67,Shipped,7
+ECO-00112,2025-05-11,CUST-0018,Mumbai,Fashion,Jeans,Marketplace,Debit Card,2,6285,0.25,9427.5,9921.24,-493.74,Delivered,6
+ECO-00181,2025-05-11,CUST-0107,Nashik,Fashion,T-Shirt,Store,Credit Card,3,1197,0.2,2872.8,2499.3,373.5,Returned,4
+ECO-00568,2025-05-15,CUST-0172,Nagpur,Beauty,Face Wash,Store,Cash on Delivery,2,6973,0.2,11156.8,9222.26,1934.54,Returned,8
+ECO-00070,2025-05-15,CUST-0234,Bengaluru,Beauty,Sunscreen,Marketplace,Net Banking,2,6379,0.05,12120.1,10791.35,1328.75,Shipped,7
+ECO-00056,2025-05-15,CUST-0079,Mumbai,Sports,Dumbbells,Website,UPI,2,8856,0.2,14169.6,11424.84,2744.76,Returned,2
+ECO-00675,2025-05-17,CUST-0123,Thane,Electronics,Tablet,Marketplace,Credit Card,4,8920,0.25,26760.0,19982.99,6777.01,Delivered,4
+ECO-00511,2025-05-18,CUST-0087,Delhi,Fashion,Handbag,Website,Cash on Delivery,5,8722,0.2,34888.0,31733.69,3154.31,Returned,4
+ECO-00216,2025-05-18,CUST-0194,Thane,Electronics,Headphones,Store,UPI,1,10302,0.1,9271.8,7071.31,2200.49,Returned,2
+ECO-00615,2025-05-18,CUST-0213,Mumbai,Electronics,Smartphone,Marketplace,Debit Card,1,8669,0.05,8235.55,5809.13,2426.42,Delivered,7
+ECO-00674,2025-05-20,CUST-0249,Nashik,Home,Bedsheet,Store,Credit Card,4,4479,0.05,17020.2,14724.16,2296.04,Delivered,5
+ECO-00800,2025-05-21,CUST-0091,Hyderabad,Electronics,Smartphone,Marketplace,UPI,2,25154,0.05,47792.6,37823.52,9969.08,Delivered,1
+ECO-00091,2025-05-21,CUST-0053,Bengaluru,Fashion,Jeans,Marketplace,Cash on Delivery,1,634,0.1,570.6,501.81,68.79,Shipped,6
+ECO-00042,2025-05-22,CUST-0145,Chennai,Home,Lamp,Store,Debit Card,3,2726,0.25,6133.5,5112.18,1021.32,Shipped,2
+ECO-00126,2025-05-22,CUST-0236,Mumbai,Electronics,Tablet,Mobile App,Cash on Delivery,4,34511,0.2,110435.2,77527.29,32907.91,Delivered,1
+ECO-00139,2025-05-23,CUST-0072,Bengaluru,Electronics,Laptop,Website,Credit Card,5,44595,0.0,222975.0,170576.5,52398.5,Delivered,4
+ECO-00751,2025-05-23,CUST-0215,Bengaluru,Sports,Running Shoes,Store,Credit Card,2,6614,0.15,11243.8,9661.6,1582.2,Returned,6
+ECO-00406,2025-05-26,CUST-0050,Thane,Beauty,Face Wash,Marketplace,Net Banking,2,8107,0.05,15403.3,12613.21,2790.09,Cancelled,4
+ECO-00037,2025-05-27,CUST-0236,Nashik,Beauty,Face Wash,Marketplace,Credit Card,2,3537,0.2,5659.2,5093.35,565.85,Delivered,7
+ECO-00766,2025-05-30,CUST-0185,Mumbai,Home,Cookware,Marketplace,Cash on Delivery,1,7554,0.2,6043.2,4804.96,1238.24,Delivered,4
+ECO-00442,2025-05-31,CUST-0095,Bengaluru,Sports,Dumbbells,Marketplace,UPI,2,2882,0.25,4323.0,4532.63,-209.63,Returned,5
+ECO-00742,2025-06-01,CUST-0088,Bengaluru,Home,Lamp,Store,Credit Card,1,7014,0.0,7014.0,4113.92,2900.08,Delivered,3
+ECO-00436,2025-06-01,CUST-0147,Chennai,Fashion,Handbag,Marketplace,Cash on Delivery,3,8624,0.1,23284.8,14264.85,9019.95,Delivered,5
+ECO-00044,2025-06-01,CUST-0131,Nagpur,Home,Lamp,Marketplace,Credit Card,5,2244,0.05,10659.0,7771.0,2888.0,Shipped,1
+ECO-00648,2025-06-01,CUST-0182,Delhi,Sports,Yoga Mat,Website,Net Banking,5,5423,0.1,24403.5,22505.88,1897.62,Delivered,7
+ECO-00703,2025-06-02,CUST-0019,Hyderabad,Beauty,Shampoo,Mobile App,Net Banking,5,7613,0.0,38065.0,30236.08,7828.92,Delivered,7
+ECO-00450,2025-06-02,CUST-0182,Bengaluru,Sports,Cricket Bat,Marketplace,Credit Card,4,6198,0.1,22312.8,17211.34,5101.46,Delivered,6
+ECO-00618,2025-06-03,CUST-0103,Nagpur,Electronics,Smartphone,Mobile App,UPI,2,2389,0.25,3583.5,2946.39,637.11,Returned,7
+ECO-00367,2025-06-04,CUST-0030,Kolkata,Sports,Running Shoes,Mobile App,Credit Card,4,8944,0.25,26832.0,28312.45,-1480.45,Delivered,3
+ECO-00664,2025-06-04,CUST-0093,Mumbai,Fashion,T-Shirt,Website,Cash on Delivery,1,1615,0.0,1615.0,1082.59,532.41,Returned,3
+ECO-00108,2025-06-04,CUST-0246,Kolkata,Home,Cookware,Mobile App,Cash on Delivery,5,5710,0.2,22840.0,21761.51,1078.49,Returned,6
+ECO-00206,2025-06-05,CUST-0090,Nagpur,Sports,Dumbbells,Marketplace,Debit Card,1,4727,0.2,3781.6,2774.77,1006.83,Shipped,7
+ECO-00161,2025-06-05,CUST-0085,Nashik,Fashion,Handbag,Mobile App,Credit Card,3,4135,0.05,11784.75,7877.85,3906.9,Delivered,4
+ECO-00799,2025-06-06,CUST-0090,Mumbai,Electronics,Tablet,Marketplace,UPI,4,38750,0.05,147250.0,118015.86,29234.14,Delivered,2
+ECO-00239,2025-06-09,CUST-0026,Kolkata,Beauty,Shampoo,Mobile App,Net Banking,1,8288,0.2,6630.4,6347.28,283.12,Returned,6
+ECO-00381,2025-06-09,CUST-0139,Thane,Home,Cookware,Store,Credit Card,1,5608,0.15,4766.8,3692.8,1074.0,Delivered,2
+ECO-00410,2025-06-09,CUST-0055,Hyderabad,Beauty,Sunscreen,Mobile App,Debit Card,1,7239,0.1,6515.1,4574.89,1940.21,Delivered,5
+ECO-00678,2025-06-12,CUST-0137,Kolkata,Fashion,Sneakers,Marketplace,Debit Card,1,5779,0.1,5201.1,3214.68,1986.42,Cancelled,4
+ECO-00403,2025-06-12,CUST-0206,Mumbai,Electronics,Smartphone,Marketplace,Credit Card,2,31878,0.2,51004.8,51418.31,-413.51,Cancelled,6
+ECO-00232,2025-06-13,CUST-0141,Chennai,Sports,Cricket Bat,Marketplace,UPI,1,2431,0.15,2066.35,1984.66,81.69,Returned,5
+ECO-00177,2025-06-19,CUST-0037,Thane,Electronics,Smartwatch,Marketplace,Cash on Delivery,3,52595,0.1,142006.5,102450.36,39556.14,Shipped,4
+ECO-00105,2025-06-19,CUST-0110,Nashik,Sports,Yoga Mat,Website,Cash on Delivery,3,4126,0.05,11759.1,9027.24,2731.86,Delivered,7
+ECO-00531,2025-06-19,CUST-0007,Nashik,Home,Bedsheet,Website,Debit Card,3,6517,0.1,17595.9,12304.37,5291.53,Delivered,3
+ECO-00701,2025-06-19,CUST-0084,Mumbai,Electronics,Laptop,Store,Credit Card,5,1420,0.15,6035.0,3945.61,2089.39,Delivered,1
+ECO-00196,2025-06-20,CUST-0197,Hyderabad,Fashion,Handbag,Mobile App,Net Banking,3,461,0.2,1106.4,851.65,254.75,Delivered,1
+ECO-00152,2025-06-20,CUST-0153,Nashik,Fashion,Sneakers,Marketplace,UPI,2,4596,0.2,7353.6,6374.83,978.77,Delivered,3
+ECO-00107,2025-06-20,CUST-0235,Nagpur,Electronics,Smartphone,Mobile App,Credit Card,1,9398,0.25,7048.5,7830.82,-782.32,Shipped,7
+ECO-00668,2025-06-21,CUST-0216,Nagpur,Sports,Running Shoes,Marketplace,Cash on Delivery,4,7619,0.0,30476.0,16858.82,13617.18,Delivered,5
+ECO-00351,2025-06-21,CUST-0224,Pune,Beauty,Face Wash,Mobile App,Debit Card,5,5572,0.0,27860.0,16400.65,11459.35,Returned,4
+ECO-00338,2025-06-21,CUST-0186,Nagpur,Electronics,Smartwatch,Store,UPI,4,26931,0.15,91565.4,89742.94,1822.46,Shipped,8
+ECO-00002,2025-06-21,CUST-0234,Thane,Fashion,Jacket,Marketplace,UPI,5,4708,0.15,20009.0,18871.78,1137.22,Cancelled,3
+ECO-00394,2025-06-22,CUST-0051,Bengaluru,Beauty,Shampoo,Mobile App,Cash on Delivery,1,3903,0.0,3903.0,2550.31,1352.69,Delivered,3
+ECO-00362,2025-06-25,CUST-0018,Bengaluru,Home,Storage Rack,Store,Credit Card,3,7158,0.2,17179.2,18108.31,-929.11,Delivered,6
+ECO-00089,2025-06-26,CUST-0163,Hyderabad,Beauty,Moisturizer,Marketplace,Credit Card,5,3744,0.0,18720.0,11120.17,7599.83,Delivered,5
+ECO-00028,2025-06-28,CUST-0033,Kolkata,Beauty,Moisturizer,Store,Credit Card,4,8059,0.1,29012.4,26426.14,2586.26,Delivered,4
+ECO-00654,2025-06-30,CUST-0177,Nashik,Fashion,Handbag,Website,Credit Card,4,7717,0.25,23151.0,19288.42,3862.58,Delivered,4
+ECO-00199,2025-06-30,CUST-0112,Chennai,Electronics,Headphones,Website,UPI,1,9621,0.0,9621.0,6760.17,2860.83,Shipped,1
+ECO-00075,2025-06-30,CUST-0174,Thane,Electronics,Smartphone,Mobile App,Credit Card,5,20252,0.15,86071.0,62168.52,23902.48,Delivered,6
+ECO-00024,2025-06-30,CUST-0002,Mumbai,Electronics,Smartphone,Mobile App,Net Banking,3,29456,0.0,88368.0,65906.76,22461.24,Delivered,6
+ECO-00267,2025-06-30,CUST-0234,Delhi,Fashion,Handbag,Mobile App,Credit Card,4,8514,0.0,34056.0,27956.76,6099.24,Cancelled,4
+ECO-00218,2025-07-01,CUST-0041,Pune,Beauty,Shampoo,Store,Credit Card,3,3821,0.05,10889.85,7785.37,3104.48,Delivered,1
+ECO-00082,2025-07-03,CUST-0064,Pune,Home,Storage Rack,Website,Credit Card,1,700,0.2,560.0,476.51,83.49,Cancelled,1
+ECO-00336,2025-07-03,CUST-0026,Bengaluru,Home,Cookware,Marketplace,Cash on Delivery,4,4007,0.15,13623.8,10516.08,3107.72,Returned,8
+ECO-00003,2025-07-04,CUST-0104,Delhi,Electronics,Tablet,Mobile App,Cash on Delivery,5,13589,0.05,64547.75,49568.37,14979.38,Delivered,3
+ECO-00100,2025-07-04,CUST-0130,Bengaluru,Beauty,Face Wash,Marketplace,Debit Card,3,3068,0.15,7823.4,5627.39,2196.01,Delivered,2
+ECO-00174,2025-07-04,CUST-0016,Chennai,Sports,Dumbbells,Mobile App,UPI,4,2417,0.0,9668.0,6280.49,3387.51,Returned,7
+ECO-00254,2025-07-07,CUST-0036,Hyderabad,Home,Cookware,Website,Cash on Delivery,2,3396,0.25,5094.0,5425.66,-331.66,Delivered,1
+ECO-00359,2025-07-07,CUST-0249,Delhi,Fashion,Sneakers,Mobile App,Credit Card,3,836,0.0,2508.0,1769.4,738.6,Cancelled,4
+ECO-00134,2025-07-09,CUST-0149,Delhi,Home,Blender,Mobile App,Debit Card,4,3446,0.2,11027.2,11233.98,-206.78,Delivered,5
+ECO-00069,2025-07-09,CUST-0195,Nashik,Electronics,Laptop,Mobile App,Cash on Delivery,4,55709,0.1,200552.4,135027.45,65524.95,Delivered,7
+ECO-00081,2025-07-10,CUST-0238,Nagpur,Fashion,Sneakers,Store,Cash on Delivery,4,1438,0.0,5752.0,3420.81,2331.19,Shipped,1
+ECO-00323,2025-07-10,CUST-0212,Hyderabad,Sports,Running Shoes,Store,Cash on Delivery,2,4023,0.2,6436.8,4690.27,1746.53,Delivered,6
+ECO-00509,2025-07-11,CUST-0213,Thane,Fashion,Jacket,Website,Debit Card,1,590,0.15,501.5,499.82,1.68,Delivered,8
+ECO-00661,2025-07-11,CUST-0082,Pune,Fashion,Jeans,Mobile App,Debit Card,2,1962,0.05,3727.8,3281.88,445.92,Returned,6
+ECO-00497,2025-07-13,CUST-0101,Kolkata,Electronics,Laptop,Mobile App,Credit Card,1,12203,0.25,9152.25,8973.35,178.9,Shipped,2
+ECO-00778,2025-07-14,CUST-0130,Kolkata,Electronics,Tablet,Mobile App,Cash on Delivery,3,52834,0.25,118876.5,88403.83,30472.67,Shipped,5
+ECO-00505,2025-07-15,CUST-0116,Mumbai,Home,Blender,Mobile App,Debit Card,3,5372,0.15,13698.6,12580.72,1117.88,Returned,4
+ECO-00123,2025-07-15,CUST-0025,Pune,Sports,Dumbbells,Mobile App,Debit Card,5,229,0.0,1145.0,877.85,267.15,Returned,4
+ECO-00159,2025-07-15,CUST-0100,Thane,Home,Lamp,Store,Net Banking,2,1167,0.25,1750.5,1914.32,-163.82,Delivered,6
+ECO-00273,2025-07-15,CUST-0182,Hyderabad,Beauty,Face Wash,Store,Credit Card,2,6513,0.2,10420.8,10213.57,207.23,Delivered,2
+ECO-00063,2025-07-17,CUST-0051,Delhi,Fashion,Jacket,Website,Debit Card,2,6666,0.2,10665.6,9352.48,1313.12,Cancelled,2
+ECO-00370,2025-07-18,CUST-0139,Hyderabad,Home,Lamp,Website,Debit Card,5,4577,0.05,21740.75,19253.8,2486.95,Returned,1
+ECO-00657,2025-07-19,CUST-0201,Nashik,Sports,Dumbbells,Mobile App,Credit Card,5,781,0.2,3124.0,2759.76,364.24,Shipped,8
+ECO-00118,2025-07-19,CUST-0226,Kolkata,Electronics,Laptop,Marketplace,UPI,4,53025,0.25,159075.0,118654.33,40420.67,Delivered,3
+ECO-00574,2025-07-19,CUST-0125,Chennai,Sports,Yoga Mat,Store,Debit Card,5,2033,0.2,8132.0,6540.58,1591.42,Delivered,5
+ECO-00101,2025-07-23,CUST-0182,Delhi,Electronics,Smartphone,Store,Net Banking,1,58068,0.15,49357.8,48521.39,836.41,Delivered,7
+ECO-00646,2025-07-23,CUST-0078,Nagpur,Home,Lamp,Website,Credit Card,4,5727,0.25,17181.0,14488.4,2692.6,Delivered,1
+ECO-00096,2025-07-24,CUST-0198,Nagpur,Home,Bedsheet,Store,Cash on Delivery,1,5948,0.0,5948.0,4679.32,1268.68,Returned,2
+ECO-00672,2025-07-25,CUST-0088,Pune,Home,Blender,Store,Net Banking,2,4493,0.2,7188.8,6305.5,883.3,Delivered,4
+ECO-00009,2025-07-25,CUST-0191,Nashik,Home,Lamp,Store,Cash on Delivery,1,1171,0.0,1171.0,933.25,237.75,Shipped,2
+ECO-00244,2025-07-25,CUST-0007,Kolkata,Electronics,Laptop,Mobile App,Credit Card,3,45197,0.15,115252.35,75053.04,40199.31,Delivered,8
+ECO-00332,2025-07-25,CUST-0203,Delhi,Electronics,Smartphone,Mobile App,Credit Card,3,41785,0.0,125355.0,95016.47,30338.53,Cancelled,5
+ECO-00114,2025-07-26,CUST-0118,Mumbai,Fashion,Sneakers,Mobile App,UPI,1,2328,0.05,2211.6,1485.86,725.74,Returned,3
+ECO-00585,2025-07-29,CUST-0244,Thane,Sports,Dumbbells,Store,Cash on Delivery,1,215,0.25,161.25,138.9,22.35,Delivered,8
+ECO-00518,2025-07-31,CUST-0225,Mumbai,Fashion,T-Shirt,Website,Net Banking,1,8263,0.05,7849.85,6322.51,1527.34,Returned,2
+ECO-00309,2025-08-02,CUST-0172,Delhi,Electronics,Tablet,Website,Credit Card,2,59224,0.0,118448.0,84167.88,34280.12,Shipped,6
+ECO-00388,2025-08-04,CUST-0114,Chennai,Fashion,Jeans,Store,Net Banking,4,3589,0.1,12920.4,10835.16,2085.24,Delivered,6
+ECO-00314,2025-08-05,CUST-0170,Bengaluru,Beauty,Perfume,Website,Debit Card,1,1000,0.25,750.0,823.83,-73.83,Delivered,8
+ECO-00356,2025-08-05,CUST-0081,Hyderabad,Beauty,Sunscreen,Website,Credit Card,1,5094,0.25,3820.5,3288.31,532.19,Delivered,5
+ECO-00737,2025-08-09,CUST-0161,Chennai,Electronics,Smartwatch,Marketplace,Credit Card,4,11792,0.2,37734.4,37292.87,441.53,Delivered,6
+ECO-00382,2025-08-09,CUST-0041,Thane,Beauty,Sunscreen,Store,Credit Card,5,1837,0.0,9185.0,6349.99,2835.01,Shipped,5
+ECO-00143,2025-08-09,CUST-0110,Nashik,Fashion,Jacket,Store,Credit Card,2,842,0.25,1263.0,1213.48,49.52,Delivered,3
+ECO-00634,2025-08-09,CUST-0170,Nashik,Home,Cookware,Mobile App,Credit Card,5,6436,0.05,30571.0,24843.85,5727.15,Delivered,6
+ECO-00153,2025-08-10,CUST-0101,Delhi,Sports,Yoga Mat,Website,Credit Card,3,4130,0.2,9912.0,7555.3,2356.7,Delivered,8
+ECO-00584,2025-08-10,CUST-0135,Nashik,Beauty,Perfume,Marketplace,Debit Card,4,6442,0.1,23191.2,18569.5,4621.7,Cancelled,4
+ECO-00456,2025-08-13,CUST-0249,Chennai,Sports,Football,Marketplace,Debit Card,4,6825,0.25,20475.0,19918.0,557.0,Delivered,7
+ECO-00173,2025-08-13,CUST-0163,Mumbai,Sports,Yoga Mat,Website,Net Banking,4,6040,0.0,24160.0,13354.66,10805.34,Shipped,1
+ECO-00554,2025-08-14,CUST-0085,Nashik,Fashion,Sneakers,Website,Net Banking,4,518,0.05,1968.4,1297.36,671.04,Delivered,5
+ECO-00280,2025-08-15,CUST-0098,Nagpur,Sports,Football,Mobile App,Cash on Delivery,2,7927,0.15,13475.9,13387.83,88.07,Delivered,3
+ECO-00251,2025-08-15,CUST-0073,Nagpur,Beauty,Face Wash,Website,UPI,1,4025,0.2,3220.0,2716.07,503.93,Shipped,7
+ECO-00525,2025-08-15,CUST-0074,Delhi,Home,Blender,Website,Cash on Delivery,5,1514,0.05,7191.5,6353.37,838.13,Cancelled,5
+ECO-00392,2025-08-17,CUST-0125,Hyderabad,Sports,Yoga Mat,Store,Credit Card,1,1433,0.25,1074.75,946.03,128.72,Delivered,1
+ECO-00696,2025-08-18,CUST-0222,Delhi,Sports,Yoga Mat,Mobile App,UPI,1,7552,0.0,7552.0,5736.49,1815.51,Cancelled,3
+ECO-00679,2025-08-18,CUST-0181,Pune,Fashion,Sneakers,Store,Debit Card,5,7342,0.15,31203.5,23435.69,7767.81,Shipped,1
+ECO-00586,2025-08-19,CUST-0086,Nashik,Beauty,Moisturizer,Website,Debit Card,4,6479,0.05,24620.2,19677.73,4942.47,Returned,4
+ECO-00771,2025-08-20,CUST-0217,Kolkata,Beauty,Perfume,Website,UPI,5,3794,0.2,15176.0,11359.53,3816.47,Cancelled,2
+ECO-00349,2025-08-22,CUST-0001,Mumbai,Home,Cookware,Website,UPI,2,1591,0.05,3022.9,1853.73,1169.17,Returned,8
+ECO-00287,2025-08-22,CUST-0041,Bengaluru,Sports,Cricket Bat,Store,Debit Card,5,4669,0.05,22177.75,14663.88,7513.87,Delivered,6
+ECO-00001,2025-08-22,CUST-0129,Delhi,Home,Cookware,Marketplace,Net Banking,4,7573,0.2,24233.6,17185.54,7048.06,Cancelled,2
+ECO-00575,2025-08-23,CUST-0181,Nashik,Fashion,Jacket,Website,UPI,3,7230,0.05,20605.5,14350.89,6254.61,Shipped,4
+ECO-00011,2025-08-23,CUST-0036,Pune,Beauty,Perfume,Website,Debit Card,2,5633,0.0,11266.0,8472.54,2793.46,Shipped,1
+ECO-00012,2025-08-24,CUST-0071,Nagpur,Fashion,Jacket,Marketplace,Debit Card,2,580,0.25,870.0,888.49,-18.49,Delivered,1
+ECO-00550,2025-08-24,CUST-0088,Nagpur,Beauty,Shampoo,Store,UPI,5,5125,0.15,21781.25,15385.95,6395.3,Returned,1
+ECO-00283,2025-08-24,CUST-0099,Nashik,Fashion,Handbag,Marketplace,UPI,3,1002,0.05,2855.7,2091.37,764.33,Returned,6
+ECO-00769,2025-08-25,CUST-0136,Pune,Home,Bedsheet,Mobile App,Debit Card,4,6343,0.25,19029.0,20707.86,-1678.86,Returned,2
+ECO-00160,2025-08-25,CUST-0162,Delhi,Home,Cookware,Website,Debit Card,5,2981,0.0,14905.0,12193.3,2711.7,Delivered,1
+ECO-00326,2025-08-28,CUST-0002,Thane,Sports,Football,Mobile App,Credit Card,2,5276,0.05,10024.4,8597.52,1426.88,Delivered,6
+ECO-00261,2025-08-29,CUST-0050,Nagpur,Fashion,Handbag,Store,Cash on Delivery,2,5374,0.1,9673.2,7475.92,2197.28,Cancelled,2
+ECO-00640,2025-09-01,CUST-0244,Thane,Electronics,Headphones,Marketplace,UPI,3,54189,0.2,130053.6,105976.82,24076.78,Delivered,5
+ECO-00193,2025-09-01,CUST-0166,Pune,Sports,Cricket Bat,Website,Cash on Delivery,3,6416,0.1,17323.2,14198.56,3124.64,Shipped,5
+ECO-00484,2025-09-03,CUST-0009,Nashik,Home,Blender,Store,Credit Card,4,395,0.25,1185.0,942.76,242.24,Cancelled,6
+ECO-00093,2025-09-03,CUST-0220,Kolkata,Beauty,Face Wash,Website,Credit Card,5,5716,0.25,21435.0,22464.29,-1029.29,Returned,5
+ECO-00205,2025-09-04,CUST-0022,Bengaluru,Fashion,T-Shirt,Mobile App,Debit Card,2,2699,0.25,4048.5,3798.26,250.24,Returned,1
+ECO-00445,2025-09-04,CUST-0235,Kolkata,Beauty,Face Wash,Marketplace,Debit Card,2,5987,0.2,9579.2,9492.75,86.45,Delivered,2
+ECO-00476,2025-09-04,CUST-0153,Delhi,Electronics,Smartphone,Marketplace,Cash on Delivery,4,9826,0.05,37338.8,31626.13,5712.67,Returned,1
+ECO-00448,2025-09-05,CUST-0209,Nagpur,Fashion,Jacket,Store,Net Banking,3,3263,0.2,7831.2,7100.4,730.8,Delivered,1
+ECO-00777,2025-09-05,CUST-0187,Nagpur,Home,Blender,Website,Cash on Delivery,5,5795,0.1,26077.5,16983.57,9093.93,Returned,5
+ECO-00699,2025-09-06,CUST-0132,Chennai,Sports,Cricket Bat,Website,Net Banking,1,4321,0.15,3672.85,3294.02,378.83,Delivered,5
+ECO-00781,2025-09-06,CUST-0126,Nashik,Sports,Cricket Bat,Store,UPI,5,2743,0.25,10286.25,8934.04,1352.21,Returned,8
+ECO-00792,2025-09-06,CUST-0068,Pune,Electronics,Tablet,Store,Net Banking,5,7136,0.05,33896.0,20092.61,13803.39,Cancelled,4
+ECO-00559,2025-09-08,CUST-0124,Mumbai,Fashion,Jacket,Mobile App,Debit Card,1,5737,0.1,5163.3,4681.52,481.78,Returned,3
+ECO-00606,2025-09-08,CUST-0157,Mumbai,Electronics,Tablet,Website,UPI,5,5248,0.1,23616.0,16752.27,6863.73,Returned,3
+ECO-00041,2025-09-08,CUST-0091,Mumbai,Electronics,Laptop,Marketplace,UPI,2,33644,0.05,63923.6,52671.88,11251.72,Delivered,3
+ECO-00017,2025-09-08,CUST-0195,Chennai,Beauty,Face Wash,Marketplace,Debit Card,1,7075,0.0,7075.0,5725.78,1349.22,Delivered,6
+ECO-00700,2025-09-09,CUST-0003,Nashik,Home,Cookware,Store,Cash on Delivery,4,5661,0.2,18115.2,17191.02,924.18,Delivered,1
+ECO-00767,2025-09-10,CUST-0170,Nagpur,Electronics,Headphones,Mobile App,UPI,3,57385,0.25,129116.25,142895.98,-13779.73,Delivered,7
+ECO-00155,2025-09-11,CUST-0243,Hyderabad,Home,Lamp,Store,UPI,3,394,0.1,1063.8,696.16,367.64,Delivered,2
+ECO-00195,2025-09-12,CUST-0126,Nagpur,Beauty,Moisturizer,Store,Cash on Delivery,3,4049,0.2,9717.6,9504.86,212.74,Delivered,6
+ECO-00444,2025-09-12,CUST-0171,Thane,Beauty,Sunscreen,Marketplace,Net Banking,3,7253,0.25,16319.25,16072.08,247.17,Returned,1
+ECO-00686,2025-09-14,CUST-0085,Bengaluru,Beauty,Moisturizer,Website,Cash on Delivery,4,1260,0.25,3780.0,3142.57,637.43,Delivered,2
+ECO-00725,2025-09-14,CUST-0100,Delhi,Sports,Cricket Bat,Website,Net Banking,5,5482,0.25,20557.5,17702.58,2854.92,Cancelled,3
+ECO-00189,2025-09-14,CUST-0182,Delhi,Sports,Football,Mobile App,Net Banking,3,4407,0.0,13221.0,9088.86,4132.14,Returned,3
+ECO-00213,2025-09-16,CUST-0189,Kolkata,Electronics,Smartphone,Website,Credit Card,1,35336,0.0,35336.0,21852.66,13483.34,Delivered,3
+ECO-00067,2025-09-16,CUST-0110,Mumbai,Sports,Running Shoes,Marketplace,Net Banking,4,6925,0.2,22160.0,19493.11,2666.89,Cancelled,1
+ECO-00745,2025-09-16,CUST-0118,Pune,Home,Bedsheet,Website,Cash on Delivery,3,3084,0.2,7401.6,6721.15,680.45,Delivered,5
+ECO-00746,2025-09-17,CUST-0223,Nashik,Beauty,Shampoo,Marketplace,Net Banking,4,4871,0.0,19484.0,13196.71,6287.29,Shipped,3
+ECO-00622,2025-09-18,CUST-0126,Bengaluru,Home,Bedsheet,Mobile App,Credit Card,1,7128,0.0,7128.0,5701.61,1426.39,Cancelled,6
+ECO-00513,2025-09-19,CUST-0230,Chennai,Home,Storage Rack,Store,Net Banking,3,2159,0.15,5505.45,4846.14,659.31,Delivered,7
+ECO-00294,2025-09-19,CUST-0139,Mumbai,Beauty,Sunscreen,Marketplace,Credit Card,5,7256,0.0,36280.0,22387.21,13892.79,Cancelled,2
+ECO-00731,2025-09-20,CUST-0181,Thane,Home,Blender,Marketplace,Debit Card,3,5524,0.05,15743.4,11718.89,4024.51,Cancelled,1
+ECO-00061,2025-09-21,CUST-0217,Nagpur,Beauty,Shampoo,Mobile App,Credit Card,3,8045,0.05,22928.25,16886.57,6041.68,Delivered,6
+ECO-00378,2025-09-23,CUST-0095,Chennai,Fashion,Jeans,Mobile App,Net Banking,4,4595,0.05,17461.0,13448.34,4012.66,Returned,2
+ECO-00236,2025-09-23,CUST-0239,Nagpur,Beauty,Moisturizer,Marketplace,Debit Card,2,3688,0.1,6638.4,5253.76,1384.64,Returned,7
+ECO-00758,2025-09-25,CUST-0225,Bengaluru,Home,Storage Rack,Marketplace,Credit Card,5,4245,0.0,21225.0,16528.17,4696.83,Delivered,8
+ECO-00715,2025-09-26,CUST-0228,Kolkata,Sports,Cricket Bat,Marketplace,Cash on Delivery,5,2598,0.0,12990.0,8267.26,4722.74,Delivered,1
+ECO-00473,2025-09-26,CUST-0235,Thane,Home,Cookware,Store,Debit Card,5,7937,0.2,31748.0,25838.27,5909.73,Delivered,4
+ECO-00641,2025-09-29,CUST-0020,Delhi,Home,Storage Rack,Store,Net Banking,4,7297,0.0,29188.0,20466.72,8721.28,Returned,2
+ECO-00121,2025-09-29,CUST-0146,Thane,Sports,Running Shoes,Website,Debit Card,4,8202,0.25,24606.0,27814.28,-3208.28,Delivered,5
+ECO-00376,2025-09-30,CUST-0014,Nagpur,Home,Lamp,Marketplace,Cash on Delivery,4,974,0.15,3311.6,2307.57,1004.03,Shipped,4
+ECO-00416,2025-10-02,CUST-0073,Mumbai,Sports,Football,Website,Net Banking,4,830,0.1,2988.0,2057.1,930.9,Shipped,3
+ECO-00307,2025-10-02,CUST-0131,Chennai,Fashion,Handbag,Website,Net Banking,3,1495,0.0,4485.0,3361.12,1123.88,Returned,8
+ECO-00302,2025-10-02,CUST-0204,Bengaluru,Beauty,Face Wash,Website,Debit Card,2,570,0.2,912.0,967.99,-55.99,Shipped,2
+ECO-00257,2025-10-02,CUST-0212,Thane,Sports,Cricket Bat,Marketplace,UPI,4,7667,0.15,26067.8,22923.13,3144.67,Delivered,2
+ECO-00339,2025-10-03,CUST-0185,Bengaluru,Fashion,Jeans,Website,Cash on Delivery,3,4009,0.15,10222.95,9266.35,956.6,Delivered,1
+ECO-00515,2025-10-03,CUST-0057,Hyderabad,Beauty,Perfume,Website,Credit Card,5,3626,0.05,17223.5,13865.19,3358.31,Cancelled,1
+ECO-00798,2025-10-04,CUST-0120,Pune,Beauty,Shampoo,Marketplace,Net Banking,3,3729,0.05,10627.65,8772.72,1854.93,Shipped,6
+ECO-00620,2025-10-07,CUST-0232,Delhi,Sports,Dumbbells,Marketplace,UPI,3,1733,0.05,4939.05,4104.25,834.8,Delivered,6
+ECO-00247,2025-10-08,CUST-0229,Nashik,Home,Blender,Marketplace,Credit Card,1,1637,0.0,1637.0,1128.18,508.82,Shipped,2
+ECO-00033,2025-10-08,CUST-0155,Thane,Fashion,Sneakers,Mobile App,Credit Card,1,6477,0.0,6477.0,4638.13,1838.87,Returned,6
+ECO-00350,2025-10-08,CUST-0162,Nagpur,Sports,Football,Mobile App,UPI,5,7151,0.1,32179.5,29101.82,3077.68,Shipped,8
+ECO-00583,2025-10-08,CUST-0234,Mumbai,Beauty,Sunscreen,Marketplace,Credit Card,5,4132,0.05,19627.0,15001.03,4625.97,Cancelled,7
+ECO-00034,2025-10-08,CUST-0143,Bengaluru,Electronics,Headphones,Website,Debit Card,3,42917,0.25,96563.25,103254.55,-6691.3,Returned,4
+ECO-00281,2025-10-09,CUST-0234,Chennai,Home,Cookware,Website,Net Banking,5,2569,0.15,10918.25,10712.76,205.49,Returned,4
+ECO-00744,2025-10-09,CUST-0053,Mumbai,Beauty,Face Wash,Marketplace,Cash on Delivery,1,8501,0.1,7650.9,6571.01,1079.89,Delivered,2
+ECO-00348,2025-10-09,CUST-0198,Hyderabad,Fashion,Jacket,Mobile App,Net Banking,3,6557,0.2,15736.8,15092.92,643.88,Delivered,4
+ECO-00761,2025-10-11,CUST-0242,Nagpur,Home,Blender,Store,Net Banking,5,5156,0.05,24491.0,15029.19,9461.81,Delivered,6
+ECO-00566,2025-10-11,CUST-0162,Chennai,Electronics,Headphones,Marketplace,Net Banking,1,22902,0.15,19466.7,12937.71,6528.99,Cancelled,6
+ECO-00252,2025-10-11,CUST-0024,Nagpur,Sports,Yoga Mat,Marketplace,Debit Card,5,5117,0.2,20468.0,17091.41,3376.59,Returned,6
+ECO-00409,2025-10-12,CUST-0190,Mumbai,Beauty,Shampoo,Marketplace,Net Banking,1,1713,0.1,1541.7,1125.3,416.4,Delivered,1
+ECO-00724,2025-10-13,CUST-0179,Nashik,Fashion,Jacket,Mobile App,Credit Card,5,7082,0.25,26557.5,25703.32,854.18,Delivered,6
+ECO-00260,2025-10-13,CUST-0051,Mumbai,Fashion,Handbag,Marketplace,Cash on Delivery,4,7277,0.1,26197.2,18967.53,7229.67,Delivered,8
+ECO-00235,2025-10-14,CUST-0007,Delhi,Home,Blender,Store,Cash on Delivery,2,5213,0.0,10426.0,8377.95,2048.05,Shipped,2
+ECO-00366,2025-10-14,CUST-0025,Nashik,Sports,Dumbbells,Mobile App,Credit Card,2,1492,0.15,2536.4,1838.89,697.51,Delivered,2
+ECO-00522,2025-10-14,CUST-0171,Kolkata,Electronics,Tablet,Marketplace,UPI,1,52321,0.0,52321.0,42966.04,9354.96,Returned,7
+ECO-00779,2025-10-15,CUST-0048,Thane,Home,Blender,Website,UPI,2,2243,0.0,4486.0,2663.62,1822.38,Returned,1
+ECO-00604,2025-10-15,CUST-0067,Bengaluru,Electronics,Smartphone,Website,Credit Card,1,13759,0.0,13759.0,10553.15,3205.85,Delivered,3
+ECO-00217,2025-10-16,CUST-0114,Mumbai,Beauty,Sunscreen,Store,Credit Card,1,1850,0.1,1665.0,1553.05,111.95,Delivered,4
+ECO-00022,2025-10-17,CUST-0093,Nashik,Beauty,Sunscreen,Marketplace,Debit Card,5,8872,0.1,39924.0,37334.11,2589.89,Delivered,2
+ECO-00519,2025-10-19,CUST-0063,Nashik,Sports,Yoga Mat,Marketplace,Cash on Delivery,5,3849,0.0,19245.0,13059.71,6185.29,Shipped,4
+ECO-00520,2025-10-20,CUST-0191,Kolkata,Fashion,Jacket,Store,Credit Card,4,7544,0.05,28667.2,22917.42,5749.78,Cancelled,5
+ECO-00611,2025-10-21,CUST-0160,Mumbai,Fashion,Jeans,Marketplace,UPI,5,5913,0.2,23652.0,21570.4,2081.6,Cancelled,3
+ECO-00380,2025-10-23,CUST-0195,Chennai,Electronics,Headphones,Marketplace,Credit Card,1,54456,0.05,51733.2,31346.82,20386.38,Returned,4
+ECO-00306,2025-10-24,CUST-0068,Nagpur,Beauty,Perfume,Store,Cash on Delivery,2,3411,0.1,6139.8,5361.88,777.92,Delivered,2
+ECO-00683,2025-10-24,CUST-0029,Bengaluru,Sports,Dumbbells,Marketplace,Debit Card,2,1326,0.2,2121.6,1507.77,613.83,Delivered,4
+ECO-00064,2025-10-24,CUST-0162,Nashik,Electronics,Smartwatch,Website,Net Banking,4,632,0.15,2148.8,1968.43,180.37,Cancelled,1
+ECO-00721,2025-10-24,CUST-0242,Mumbai,Home,Blender,Website,Debit Card,4,6914,0.2,22124.8,17199.19,4925.61,Returned,4
+ECO-00393,2025-10-25,CUST-0079,Nagpur,Fashion,Handbag,Marketplace,UPI,3,4513,0.2,10831.2,8566.3,2264.9,Delivered,5
+ECO-00481,2025-10-26,CUST-0186,Nagpur,Home,Cookware,Marketplace,Debit Card,4,6898,0.15,23453.2,16847.48,6605.72,Delivered,4
+ECO-00567,2025-10-26,CUST-0202,Nashik,Home,Storage Rack,Website,UPI,5,1584,0.15,6732.0,4516.38,2215.62,Delivered,4
+ECO-00786,2025-10-27,CUST-0246,Bengaluru,Beauty,Moisturizer,Website,Credit Card,5,4946,0.1,22257.0,20662.26,1594.74,Returned,5
+ECO-00614,2025-10-28,CUST-0125,Thane,Fashion,Sneakers,Marketplace,Debit Card,3,4772,0.0,14316.0,8284.63,6031.37,Cancelled,5
+ECO-00274,2025-10-29,CUST-0009,Hyderabad,Beauty,Sunscreen,Marketplace,Debit Card,4,3223,0.1,11602.8,9674.58,1928.22,Shipped,6
+ECO-00342,2025-10-30,CUST-0215,Pune,Beauty,Shampoo,Website,Credit Card,2,238,0.0,476.0,380.33,95.67,Delivered,7
+ECO-00726,2025-10-31,CUST-0126,Pune,Electronics,Smartphone,Website,Cash on Delivery,2,27305,0.25,40957.5,31174.05,9783.45,Returned,6
+ECO-00723,2025-10-31,CUST-0160,Nashik,Beauty,Face Wash,Marketplace,Net Banking,2,814,0.0,1628.0,1376.64,251.36,Delivered,1
+ECO-00340,2025-11-02,CUST-0223,Nagpur,Fashion,Handbag,Website,Debit Card,1,3936,0.25,2952.0,2395.19,556.81,Delivered,5
+ECO-00579,2025-11-02,CUST-0216,Mumbai,Electronics,Laptop,Store,Cash on Delivery,5,27812,0.1,125154.0,92624.87,32529.13,Cancelled,5
+ECO-00741,2025-11-02,CUST-0069,Chennai,Fashion,Jeans,Store,Cash on Delivery,3,2849,0.15,7264.95,6924.44,340.51,Delivered,2
+ECO-00219,2025-11-03,CUST-0052,Nagpur,Sports,Cricket Bat,Website,Debit Card,3,8207,0.25,18465.75,17200.43,1265.32,Shipped,7
+ECO-00600,2025-11-04,CUST-0209,Mumbai,Beauty,Perfume,Website,Net Banking,1,7260,0.15,6171.0,5268.32,902.68,Delivered,5
+ECO-00240,2025-11-04,CUST-0104,Bengaluru,Sports,Running Shoes,Marketplace,Net Banking,1,4744,0.05,4506.8,3669.54,837.26,Delivered,2
+ECO-00732,2025-11-04,CUST-0027,Kolkata,Beauty,Shampoo,Marketplace,Net Banking,3,6741,0.0,20223.0,12207.56,8015.44,Shipped,6
+ECO-00144,2025-11-04,CUST-0021,Hyderabad,Electronics,Headphones,Website,Credit Card,4,5071,0.2,16227.2,16213.89,13.31,Delivered,5
+ECO-00377,2025-11-05,CUST-0051,Mumbai,Electronics,Tablet,Store,Debit Card,4,50349,0.0,201396.0,150220.48,51175.52,Returned,1
+ECO-00691,2025-11-05,CUST-0156,Bengaluru,Sports,Football,Mobile App,Net Banking,4,8528,0.25,25584.0,19696.02,5887.98,Delivered,7
+ECO-00589,2025-11-06,CUST-0248,Kolkata,Sports,Running Shoes,Mobile App,UPI,2,4387,0.0,8774.0,5836.49,2937.51,Returned,3
+ECO-00630,2025-11-07,CUST-0135,Kolkata,Sports,Dumbbells,Marketplace,Cash on Delivery,1,1564,0.15,1329.4,1302.94,26.46,Shipped,8
+ECO-00404,2025-11-09,CUST-0084,Kolkata,Beauty,Face Wash,Store,Cash on Delivery,5,7003,0.05,33264.25,21107.85,12156.4,Delivered,5
+ECO-00655,2025-11-09,CUST-0051,Thane,Sports,Dumbbells,Website,Net Banking,2,5197,0.15,8834.9,7946.91,887.99,Delivered,6
+ECO-00405,2025-11-09,CUST-0075,Thane,Home,Storage Rack,Store,Debit Card,2,1464,0.0,2928.0,2048.54,879.46,Delivered,7
+ECO-00491,2025-11-10,CUST-0155,Kolkata,Electronics,Laptop,Store,Debit Card,4,44223,0.0,176892.0,116405.97,60486.03,Cancelled,7
+ECO-00115,2025-11-10,CUST-0021,Delhi,Electronics,Headphones,Store,Net Banking,2,42759,0.25,64138.5,70100.67,-5962.17,Cancelled,3
+ECO-00368,2025-11-11,CUST-0065,Nagpur,Beauty,Moisturizer,Marketplace,UPI,1,5596,0.2,4476.8,4709.6,-232.8,Delivered,8
+ECO-00752,2025-11-12,CUST-0106,Delhi,Electronics,Laptop,Store,Debit Card,2,42122,0.1,75819.6,59338.78,16480.82,Delivered,4
+ECO-00086,2025-11-13,CUST-0081,Chennai,Electronics,Smartphone,Store,Net Banking,5,24894,0.0,124470.0,76549.97,47920.03,Cancelled,5
+ECO-00540,2025-11-13,CUST-0205,Kolkata,Fashion,Sneakers,Store,Credit Card,1,1215,0.25,911.25,726.43,184.82,Delivered,4
+ECO-00512,2025-11-14,CUST-0243,Delhi,Sports,Football,Store,Credit Card,4,419,0.0,1676.0,989.02,686.98,Cancelled,4
+ECO-00167,2025-11-16,CUST-0213,Kolkata,Sports,Cricket Bat,Marketplace,Net Banking,3,7684,0.1,20746.8,17075.69,3671.11,Shipped,7
+ECO-00490,2025-11-16,CUST-0191,Nashik,Beauty,Shampoo,Website,Debit Card,3,7433,0.05,21184.05,12829.92,8354.13,Delivered,3
+ECO-00461,2025-11-18,CUST-0180,Delhi,Beauty,Moisturizer,Website,Credit Card,5,7497,0.15,31862.25,22036.46,9825.79,Shipped,6
+ECO-00068,2025-11-19,CUST-0160,Mumbai,Beauty,Shampoo,Website,Credit Card,3,6298,0.15,16059.9,14191.94,1867.96,Cancelled,3
+ECO-00038,2025-11-20,CUST-0108,Nashik,Fashion,Sneakers,Website,Cash on Delivery,5,6738,0.1,30321.0,24406.57,5914.43,Shipped,2
+ECO-00684,2025-11-20,CUST-0092,Nagpur,Electronics,Headphones,Mobile App,Net Banking,1,51303,0.2,41042.4,36040.03,5002.37,Delivered,3
+ECO-00221,2025-11-24,CUST-0212,Hyderabad,Sports,Running Shoes,Mobile App,Credit Card,1,7399,0.05,7029.05,6285.81,743.24,Shipped,5
+ECO-00708,2025-11-24,CUST-0144,Pune,Electronics,Smartphone,Mobile App,UPI,1,5946,0.1,5351.4,3596.68,1754.72,Delivered,1
+ECO-00580,2025-11-24,CUST-0018,Nagpur,Fashion,Sneakers,Marketplace,UPI,1,5248,0.0,5248.0,3598.47,1649.53,Delivered,1
+ECO-00720,2025-11-25,CUST-0135,Pune,Beauty,Moisturizer,Store,UPI,3,5088,0.1,13737.6,9671.55,4066.05,Delivered,5
+ECO-00399,2025-11-26,CUST-0063,Chennai,Beauty,Shampoo,Mobile App,Net Banking,3,7586,0.0,22758.0,18243.87,4514.13,Shipped,4
+ECO-00587,2025-11-30,CUST-0025,Hyderabad,Electronics,Laptop,Website,Net Banking,2,29231,0.15,49692.7,35923.95,13768.75,Shipped,2
+ECO-00459,2025-12-01,CUST-0052,Chennai,Home,Storage Rack,Store,Net Banking,5,489,0.25,1833.75,1484.09,349.66,Delivered,8
+ECO-00718,2025-12-03,CUST-0169,Chennai,Beauty,Face Wash,Website,Net Banking,2,2085,0.2,3336.0,2435.91,900.09,Delivered,7
+ECO-00485,2025-12-04,CUST-0230,Kolkata,Fashion,Sneakers,Marketplace,Credit Card,2,7769,0.05,14761.1,8976.14,5784.96,Delivered,2
+ECO-00204,2025-12-04,CUST-0072,Chennai,Beauty,Perfume,Marketplace,Net Banking,4,693,0.15,2356.2,1713.28,642.92,Delivered,1
+ECO-00764,2025-12-04,CUST-0097,Pune,Electronics,Laptop,Mobile App,UPI,2,48980,0.2,78368.0,59506.28,18861.72,Delivered,3
+ECO-00451,2025-12-08,CUST-0043,Bengaluru,Sports,Running Shoes,Website,Credit Card,1,580,0.0,580.0,490.2,89.8,Delivered,6
+ECO-00313,2025-12-08,CUST-0127,Chennai,Home,Bedsheet,Store,Net Banking,1,2376,0.15,2019.6,1743.65,275.95,Cancelled,8
+ECO-00429,2025-12-14,CUST-0107,Mumbai,Sports,Running Shoes,Store,Net Banking,1,4312,0.15,3665.2,2525.07,1140.13,Cancelled,2
+ECO-00170,2025-12-14,CUST-0013,Delhi,Electronics,Smartwatch,Marketplace,Net Banking,2,1909,0.25,2863.5,2879.21,-15.71,Shipped,2
+ECO-00151,2025-12-15,CUST-0184,Nashik,Electronics,Headphones,Marketplace,Debit Card,5,50605,0.2,202420.0,154601.38,47818.62,Returned,1
+ECO-00639,2025-12-15,CUST-0206,Bengaluru,Sports,Football,Mobile App,UPI,5,5935,0.1,26707.5,25180.49,1527.01,Returned,2
+ECO-00464,2025-12-15,CUST-0102,Bengaluru,Electronics,Smartphone,Website,Cash on Delivery,2,43804,0.05,83227.6,51699.21,31528.39,Delivered,1
+ECO-00454,2025-12-16,CUST-0212,Mumbai,Beauty,Moisturizer,Website,Debit Card,1,7662,0.0,7662.0,5426.65,2235.35,Delivered,1
+ECO-00452,2025-12-16,CUST-0032,Nashik,Fashion,Sneakers,Marketplace,Credit Card,5,8027,0.15,34114.75,33350.34,764.41,Delivered,6
+ECO-00613,2025-12-16,CUST-0113,Delhi,Sports,Yoga Mat,Store,Cash on Delivery,3,3426,0.25,7708.5,7685.9,22.6,Shipped,2
+ECO-00141,2025-12-16,CUST-0094,Kolkata,Electronics,Smartwatch,Mobile App,Net Banking,5,35234,0.0,176170.0,130197.45,45972.55,Returned,2
+ECO-00619,2025-12-17,CUST-0139,Hyderabad,Beauty,Moisturizer,Marketplace,Net Banking,2,4444,0.2,7110.4,5988.54,1121.86,Cancelled,4
+ECO-00228,2025-12-17,CUST-0139,Pune,Sports,Running Shoes,Store,Net Banking,3,7948,0.05,22651.8,16651.55,6000.25,Shipped,7
+ECO-00635,2025-12-17,CUST-0161,Hyderabad,Beauty,Face Wash,Website,Credit Card,3,5904,0.2,14169.6,11564.89,2604.71,Shipped,8
+ECO-00300,2025-12-18,CUST-0084,Chennai,Home,Bedsheet,Store,Cash on Delivery,3,2327,0.05,6631.95,5347.46,1284.49,Cancelled,4
+ECO-00230,2025-12-19,CUST-0005,Delhi,Fashion,Handbag,Marketplace,Debit Card,3,1642,0.0,4926.0,3863.96,1062.04,Delivered,4
+ECO-00437,2025-12-19,CUST-0104,Nashik,Sports,Football,Website,Debit Card,3,1975,0.15,5036.25,4580.16,456.09,Shipped,3
+ECO-00127,2025-12-19,CUST-0052,Bengaluru,Home,Blender,Marketplace,Credit Card,4,1222,0.2,3910.4,2973.76,936.64,Delivered,4
+ECO-00501,2025-12-19,CUST-0167,Thane,Sports,Cricket Bat,Marketplace,Credit Card,2,5924,0.25,8886.0,9077.3,-191.3,Shipped,3
+ECO-00032,2025-12-19,CUST-0136,Nagpur,Fashion,Handbag,Store,Debit Card,3,2893,0.1,7811.1,5625.09,2186.01,Delivered,7
+ECO-00182,2025-12-19,CUST-0138,Bengaluru,Sports,Football,Store,Credit Card,1,4168,0.2,3334.4,2908.13,426.27,Delivered,2
+ECO-00729,2025-12-19,CUST-0212,Pune,Fashion,Jeans,Mobile App,UPI,4,2664,0.25,7992.0,7272.78,719.22,Cancelled,5
+ECO-00602,2025-12-20,CUST-0030,Mumbai,Beauty,Shampoo,Mobile App,Debit Card,2,7853,0.05,14920.7,8741.43,6179.27,Returned,1
+ECO-00411,2025-12-22,CUST-0080,Mumbai,Electronics,Smartphone,Store,Credit Card,1,58821,0.0,58821.0,40195.01,18625.99,Delivered,2
+ECO-00676,2025-12-23,CUST-0093,Hyderabad,Beauty,Sunscreen,Marketplace,Credit Card,5,6940,0.25,26025.0,29402.81,-3377.81,Delivered,4
+ECO-00475,2025-12-23,CUST-0089,Bengaluru,Sports,Football,Website,Net Banking,4,7738,0.1,27856.8,21932.07,5924.73,Shipped,4
+ECO-00617,2025-12-24,CUST-0076,Kolkata,Sports,Football,Marketplace,Debit Card,4,5168,0.05,19638.4,15223.23,4415.17,Delivered,8
+ECO-00036,2025-12-25,CUST-0152,Thane,Electronics,Laptop,Website,Credit Card,3,36161,0.05,103058.85,86775.06,16283.79,Returned,6
+ECO-00756,2025-12-26,CUST-0007,Kolkata,Electronics,Laptop,Website,Cash on Delivery,5,757,0.1,3406.5,3158.31,248.19,Returned,2
+ECO-00426,2025-12-26,CUST-0078,Nashik,Beauty,Perfume,Website,Cash on Delivery,1,4904,0.25,3678.0,2911.81,766.19,Shipped,8
+ECO-00469,2025-12-26,CUST-0056,Bengaluru,Beauty,Moisturizer,Website,Credit Card,5,7006,0.05,33278.5,26058.45,7220.05,Cancelled,6
+ECO-00453,2025-12-27,CUST-0122,Thane,Sports,Dumbbells,Marketplace,UPI,5,7077,0.0,35385.0,26475.51,8909.49,Delivered,2
+ECO-00593,2025-12-27,CUST-0174,Pune,Sports,Running Shoes,Marketplace,Cash on Delivery,1,6975,0.0,6975.0,5244.7,1730.3,Shipped,7
+ECO-00389,2025-12-28,CUST-0044,Mumbai,Sports,Yoga Mat,Marketplace,Debit Card,5,2944,0.1,13248.0,11690.15,1557.85,Cancelled,3
+ECO-00315,2025-12-28,CUST-0041,Delhi,Sports,Yoga Mat,Marketplace,Net Banking,3,3362,0.1,9077.4,5689.55,3387.85,Shipped,4
+ECO-00495,2025-12-29,CUST-0125,Hyderabad,Beauty,Shampoo,Store,Cash on Delivery,5,2196,0.0,10980.0,8320.43,2659.57,Delivered,8
+ECO-00527,2026-01-01,CUST-0044,Mumbai,Fashion,Jeans,Store,Credit Card,2,2752,0.05,5228.8,3141.46,2087.34,Delivered,2
+ECO-00371,2026-01-02,CUST-0032,Pune,Fashion,T-Shirt,Website,Cash on Delivery,1,8253,0.0,8253.0,5214.51,3038.49,Shipped,4
+ECO-00797,2026-01-02,CUST-0190,Thane,Home,Blender,Mobile App,Cash on Delivery,5,5834,0.15,24794.5,18351.19,6443.31,Delivered,2
+ECO-00521,2026-01-03,CUST-0139,Mumbai,Electronics,Laptop,Mobile App,Net Banking,1,51047,0.25,38285.25,30449.26,7835.99,Cancelled,2
+ECO-00060,2026-01-04,CUST-0056,Chennai,Beauty,Sunscreen,Mobile App,Net Banking,3,8201,0.25,18452.25,18333.06,119.19,Cancelled,4
+ECO-00358,2026-01-05,CUST-0059,Delhi,Electronics,Tablet,Website,UPI,5,15231,0.15,64731.75,59300.93,5430.82,Delivered,2
+ECO-00499,2026-01-06,CUST-0058,Nagpur,Sports,Football,Website,Cash on Delivery,2,5054,0.0,10108.0,6140.12,3967.88,Returned,4
+ECO-00241,2026-01-06,CUST-0144,Delhi,Fashion,Handbag,Marketplace,Credit Card,2,5266,0.15,8952.2,7957.48,994.72,Delivered,3
+ECO-00553,2026-01-06,CUST-0168,Thane,Sports,Yoga Mat,Store,Net Banking,1,1330,0.2,1064.0,1057.5,6.5,Delivered,4
+ECO-00246,2026-01-08,CUST-0235,Chennai,Fashion,T-Shirt,Store,Credit Card,4,5400,0.05,20520.0,16398.04,4121.96,Returned,6
+ECO-00526,2026-01-09,CUST-0149,Bengaluru,Electronics,Headphones,Website,UPI,1,46555,0.1,41899.5,28108.35,13791.15,Cancelled,5
+ECO-00387,2026-01-09,CUST-0064,Pune,Beauty,Sunscreen,Website,Debit Card,2,639,0.0,1278.0,1079.39,198.61,Delivered,2
+ECO-00223,2026-01-11,CUST-0058,Hyderabad,Beauty,Sunscreen,Marketplace,Cash on Delivery,1,8034,0.05,7632.3,6577.42,1054.88,Delivered,4
+ECO-00623,2026-01-13,CUST-0013,Bengaluru,Beauty,Shampoo,Store,UPI,2,3667,0.0,7334.0,5847.64,1486.36,Delivered,6
+ECO-00760,2026-01-16,CUST-0099,Mumbai,Fashion,T-Shirt,Website,UPI,4,4638,0.25,13914.0,13071.4,842.6,Delivered,4
+ECO-00573,2026-01-16,CUST-0166,Kolkata,Sports,Cricket Bat,Store,Net Banking,3,7428,0.0,22284.0,13733.95,8550.05,Returned,2
+ECO-00432,2026-01-17,CUST-0111,Chennai,Beauty,Face Wash,Mobile App,Net Banking,1,6669,0.1,6002.1,4204.39,1797.71,Returned,3
+ECO-00047,2026-01-17,CUST-0120,Nashik,Home,Storage Rack,Store,UPI,3,4705,0.0,14115.0,7949.12,6165.88,Delivered,5
+ECO-00626,2026-01-19,CUST-0104,Thane,Electronics,Smartwatch,Mobile App,Debit Card,2,41026,0.15,69744.2,67715.16,2029.04,Delivered,5
+ECO-00324,2026-01-19,CUST-0172,Mumbai,Beauty,Moisturizer,Mobile App,Credit Card,4,1246,0.1,4485.6,3776.74,708.86,Delivered,1
+ECO-00031,2026-01-20,CUST-0225,Hyderabad,Sports,Running Shoes,Marketplace,Credit Card,3,5715,0.05,16287.75,10496.77,5790.98,Delivered,5
+ECO-00577,2026-01-20,CUST-0245,Mumbai,Fashion,Handbag,Store,Net Banking,3,1147,0.0,3441.0,2583.54,857.46,Shipped,7
+ECO-00018,2026-01-21,CUST-0044,Mumbai,Beauty,Face Wash,Mobile App,Credit Card,1,5841,0.15,4964.85,4508.97,455.88,Cancelled,2
+ECO-00353,2026-01-21,CUST-0146,Kolkata,Beauty,Perfume,Marketplace,Net Banking,1,5728,0.25,4296.0,3346.11,949.89,Delivered,3
+ECO-00049,2026-01-22,CUST-0036,Bengaluru,Beauty,Perfume,Website,UPI,2,3077,0.15,5230.9,4327.88,903.02,Delivered,8
+ECO-00561,2026-01-22,CUST-0240,Thane,Sports,Cricket Bat,Store,Net Banking,1,5748,0.0,5748.0,3661.07,2086.93,Cancelled,8
+ECO-00624,2026-01-23,CUST-0060,Kolkata,Fashion,Handbag,Website,UPI,3,4005,0.15,10212.75,9651.62,561.13,Delivered,2
+ECO-00124,2026-01-23,CUST-0002,Nashik,Home,Bedsheet,Mobile App,UPI,2,6649,0.25,9973.5,10201.66,-228.16,Delivered,2
+ECO-00304,2026-01-24,CUST-0048,Bengaluru,Beauty,Perfume,Mobile App,UPI,2,7249,0.25,10873.5,9444.11,1429.39,Delivered,5
+ECO-00457,2026-01-25,CUST-0006,Hyderabad,Beauty,Shampoo,Store,Credit Card,3,8132,0.2,19516.8,16228.26,3288.54,Delivered,7
+ECO-00259,2026-01-26,CUST-0246,Nagpur,Beauty,Shampoo,Store,Debit Card,4,7289,0.2,23324.8,24047.12,-722.32,Delivered,5
+ECO-00055,2026-01-26,CUST-0030,Nagpur,Electronics,Tablet,Mobile App,Credit Card,5,10912,0.15,46376.0,37029.14,9346.86,Shipped,8
+ECO-00272,2026-01-26,CUST-0079,Kolkata,Fashion,Handbag,Marketplace,Net Banking,5,6630,0.15,28177.5,27189.96,987.54,Delivered,1
+ECO-00784,2026-01-27,CUST-0045,Nagpur,Fashion,Jeans,Store,UPI,3,2683,0.25,6036.75,6240.2,-203.45,Cancelled,5
+ECO-00768,2026-01-27,CUST-0024,Nashik,Sports,Running Shoes,Store,Cash on Delivery,2,320,0.1,576.0,538.73,37.27,Returned,6
+ECO-00253,2026-01-27,CUST-0084,Hyderabad,Beauty,Shampoo,Marketplace,Credit Card,2,2393,0.25,3589.5,3090.36,499.14,Delivered,7
+ECO-00220,2026-01-28,CUST-0181,Nagpur,Sports,Yoga Mat,Marketplace,Debit Card,3,7663,0.25,17241.75,15914.09,1327.66,Returned,6
+ECO-00425,2026-01-28,CUST-0021,Bengaluru,Home,Blender,Marketplace,Debit Card,5,2567,0.15,10909.75,7551.07,3358.68,Delivered,3
+ECO-00660,2026-01-30,CUST-0172,Nashik,Home,Storage Rack,Marketplace,Credit Card,2,6486,0.2,10377.6,9976.23,401.37,Cancelled,2
+ECO-00301,2026-01-31,CUST-0092,Hyderabad,Beauty,Shampoo,Marketplace,Credit Card,4,5498,0.25,16494.0,16259.52,234.48,Returned,3
+ECO-00551,2026-02-01,CUST-0217,Chennai,Beauty,Shampoo,Mobile App,Credit Card,3,7427,0.05,21166.95,17690.06,3476.89,Delivered,5
+ECO-00391,2026-02-02,CUST-0020,Hyderabad,Fashion,Sneakers,Store,Debit Card,5,8431,0.1,37939.5,34652.57,3286.93,Shipped,6
+ECO-00020,2026-02-02,CUST-0233,Chennai,Sports,Football,Website,Net Banking,3,7361,0.2,17666.4,14124.57,3541.83,Delivered,6
+ECO-00237,2026-02-04,CUST-0094,Pune,Fashion,Handbag,Website,Debit Card,5,7498,0.15,31866.5,24858.01,7008.49,Cancelled,3
+ECO-00477,2026-02-05,CUST-0102,Mumbai,Fashion,T-Shirt,Mobile App,Cash on Delivery,5,345,0.05,1638.75,1173.26,465.49,Delivered,4
+ECO-00250,2026-02-05,CUST-0064,Kolkata,Beauty,Perfume,Marketplace,Net Banking,4,6267,0.25,18801.0,19192.66,-391.66,Cancelled,5
+ECO-00335,2026-02-07,CUST-0023,Pune,Home,Cookware,Store,UPI,4,4218,0.0,16872.0,13950.35,2921.65,Cancelled,7
+ECO-00651,2026-02-08,CUST-0047,Thane,Home,Bedsheet,Store,Debit Card,1,6537,0.05,6210.15,5418.09,792.06,Delivered,4
+ECO-00027,2026-02-08,CUST-0054,Hyderabad,Home,Cookware,Mobile App,Net Banking,3,2715,0.25,6108.75,6384.38,-275.63,Delivered,1
+ECO-00747,2026-02-09,CUST-0173,Bengaluru,Beauty,Moisturizer,Store,UPI,2,8195,0.25,12292.5,11214.67,1077.83,Cancelled,2
+ECO-00549,2026-02-10,CUST-0212,Mumbai,Home,Blender,Mobile App,Credit Card,4,3699,0.25,11097.0,8462.29,2634.71,Cancelled,5
+ECO-00677,2026-02-11,CUST-0107,Mumbai,Electronics,Laptop,Store,Credit Card,1,36178,0.15,30751.3,27331.78,3419.52,Returned,2
+ECO-00787,2026-02-12,CUST-0245,Hyderabad,Beauty,Face Wash,Marketplace,Credit Card,5,1851,0.1,8329.5,6711.2,1618.3,Delivered,2
+ECO-00467,2026-02-12,CUST-0190,Bengaluru,Sports,Dumbbells,Marketplace,Credit Card,4,4858,0.25,14574.0,15832.9,-1258.9,Cancelled,3
+ECO-00133,2026-02-12,CUST-0047,Kolkata,Fashion,Jacket,Website,UPI,3,1939,0.25,4362.75,3218.4,1144.35,Shipped,6
+ECO-00647,2026-02-14,CUST-0190,Nashik,Sports,Cricket Bat,Website,Cash on Delivery,4,3433,0.15,11672.2,11095.53,576.67,Cancelled,5
+ECO-00424,2026-02-14,CUST-0183,Chennai,Electronics,Tablet,Mobile App,Credit Card,5,22282,0.2,89128.0,72479.2,16648.8,Delivered,2
+ECO-00608,2026-02-15,CUST-0142,Delhi,Fashion,Jacket,Website,UPI,3,2045,0.05,5828.25,4874.67,953.58,Delivered,6
+ECO-00095,2026-02-16,CUST-0066,Kolkata,Electronics,Smartwatch,Marketplace,Debit Card,1,21861,0.0,21861.0,14276.34,7584.66,Shipped,1
+ECO-00078,2026-02-17,CUST-0107,Mumbai,Home,Lamp,Website,Cash on Delivery,2,1909,0.15,3245.3,2577.71,667.59,Returned,8
+ECO-00029,2026-02-17,CUST-0011,Thane,Home,Cookware,Website,UPI,2,6296,0.05,11962.4,7046.35,4916.05,Delivered,6
+ECO-00087,2026-02-18,CUST-0087,Thane,Fashion,T-Shirt,Marketplace,UPI,3,7810,0.25,17572.5,17302.4,270.1,Returned,2
+ECO-00601,2026-02-19,CUST-0177,Delhi,Fashion,Jeans,Store,Cash on Delivery,1,1936,0.25,1452.0,1276.13,175.87,Delivered,6
+ECO-00208,2026-02-21,CUST-0019,Chennai,Home,Blender,Mobile App,Debit Card,3,7680,0.2,18432.0,15701.05,2730.95,Delivered,3
+ECO-00117,2026-02-22,CUST-0060,Nagpur,Beauty,Perfume,Mobile App,Cash on Delivery,5,752,0.0,3760.0,2659.49,1100.51,Returned,7
+ECO-00755,2026-02-22,CUST-0097,Nagpur,Home,Storage Rack,Marketplace,Cash on Delivery,4,8498,0.25,25494.0,23679.73,1814.27,Returned,5
+ECO-00092,2026-02-22,CUST-0064,Delhi,Beauty,Shampoo,Marketplace,Credit Card,5,2627,0.2,10508.0,7710.88,2797.12,Returned,3
+ECO-00795,2026-02-23,CUST-0245,Hyderabad,Beauty,Shampoo,Mobile App,UPI,3,2905,0.1,7843.5,7045.92,797.58,Delivered,7
+ECO-00542,2026-02-24,CUST-0247,Nagpur,Fashion,Jeans,Mobile App,Net Banking,4,6884,0.25,20652.0,19486.42,1165.58,Delivered,7
+ECO-00688,2026-02-24,CUST-0126,Chennai,Fashion,Jacket,Store,Debit Card,5,2838,0.25,10642.5,11152.88,-510.38,Returned,4
+ECO-00431,2026-02-26,CUST-0048,Mumbai,Fashion,Jacket,Store,Cash on Delivery,2,5423,0.15,9219.1,8724.66,494.44,Shipped,3
+ECO-00471,2026-02-26,CUST-0069,Pune,Home,Bedsheet,Mobile App,Cash on Delivery,3,7160,0.05,20406.0,17985.74,2420.26,Cancelled,7
+ECO-00165,2026-02-26,CUST-0121,Chennai,Beauty,Sunscreen,Store,Credit Card,1,8385,0.1,7546.5,6796.2,750.3,Cancelled,4
+ECO-00145,2026-03-01,CUST-0035,Thane,Home,Cookware,Store,Cash on Delivery,2,1138,0.2,1820.8,1573.35,247.45,Cancelled,1
+ECO-00488,2026-03-01,CUST-0224,Mumbai,Electronics,Tablet,Marketplace,Debit Card,4,38837,0.2,124278.4,105831.67,18446.73,Delivered,8
+ECO-00535,2026-03-01,CUST-0062,Mumbai,Beauty,Sunscreen,Store,Cash on Delivery,4,7358,0.25,22074.0,21612.74,461.26,Delivered,3
+ECO-00179,2026-03-02,CUST-0120,Kolkata,Home,Storage Rack,Store,UPI,2,5069,0.25,7603.5,7648.56,-45.06,Delivered,4
+ECO-00478,2026-03-02,CUST-0056,Delhi,Electronics,Headphones,Mobile App,Credit Card,3,40823,0.15,104098.65,95454.48,8644.17,Delivered,2
+ECO-00299,2026-03-04,CUST-0033,Chennai,Home,Blender,Marketplace,Debit Card,1,2183,0.15,1855.55,1343.66,511.89,Shipped,8
+ECO-00398,2026-03-05,CUST-0045,Pune,Sports,Yoga Mat,Store,Net Banking,3,6518,0.25,14665.5,10830.19,3835.31,Delivered,7
+ECO-00460,2026-03-07,CUST-0039,Pune,Sports,Cricket Bat,Store,Debit Card,3,744,0.1,2008.8,1431.66,577.14,Cancelled,7
+ECO-00650,2026-03-07,CUST-0076,Bengaluru,Beauty,Moisturizer,Marketplace,Credit Card,1,7533,0.05,7156.35,4403.17,2753.18,Shipped,2
+ECO-00595,2026-03-07,CUST-0225,Hyderabad,Home,Bedsheet,Marketplace,Net Banking,5,7278,0.25,27292.5,28473.88,-1181.38,Cancelled,8
+ECO-00140,2026-03-07,CUST-0063,Bengaluru,Home,Blender,Mobile App,Debit Card,3,4298,0.05,12249.3,8288.65,3960.65,Returned,4
+ECO-00612,2026-03-09,CUST-0164,Nagpur,Fashion,Jeans,Store,Cash on Delivery,5,4112,0.1,18504.0,16004.82,2499.18,Delivered,5
+ECO-00420,2026-03-09,CUST-0041,Delhi,Fashion,Handbag,Marketplace,Debit Card,1,679,0.2,543.2,452.55,90.65,Shipped,5
+ECO-00106,2026-03-09,CUST-0166,Thane,Electronics,Smartwatch,Marketplace,Net Banking,1,30604,0.15,26013.4,20245.39,5768.01,Shipped,2
+ECO-00562,2026-03-09,CUST-0242,Nagpur,Beauty,Shampoo,Marketplace,Cash on Delivery,3,7225,0.15,18423.75,17389.29,1034.46,Delivered,4
+ECO-00375,2026-03-11,CUST-0100,Nagpur,Sports,Cricket Bat,Store,Credit Card,2,3002,0.05,5703.8,3828.54,1875.26,Cancelled,5
+ECO-00396,2026-03-11,CUST-0237,Nagpur,Beauty,Moisturizer,Store,Cash on Delivery,1,544,0.15,462.4,437.77,24.63,Delivered,8
+ECO-00265,2026-03-12,CUST-0020,Bengaluru,Fashion,Handbag,Mobile App,Credit Card,5,791,0.1,3559.5,2871.91,687.59,Delivered,8
+ECO-00780,2026-03-12,CUST-0183,Delhi,Sports,Football,Store,Debit Card,5,1437,0.1,6466.5,4716.02,1750.48,Delivered,5
+ECO-00008,2026-03-14,CUST-0120,Chennai,Home,Cookware,Store,Cash on Delivery,3,2715,0.1,7330.5,6250.19,1080.31,Delivered,2
+ECO-00043,2026-03-14,CUST-0230,Mumbai,Electronics,Headphones,Website,Net Banking,3,46943,0.2,112663.2,103891.83,8771.37,Delivered,8
+ECO-00142,2026-03-14,CUST-0128,Mumbai,Beauty,Perfume,Store,Cash on Delivery,4,3595,0.05,13661.0,11453.42,2207.58,Returned,2
+ECO-00707,2026-03-15,CUST-0114,Thane,Electronics,Smartwatch,Store,Net Banking,5,17829,0.25,66858.75,53400.55,13458.2,Delivered,2
+ECO-00190,2026-03-15,CUST-0041,Mumbai,Home,Blender,Store,Net Banking,1,2508,0.0,2508.0,1551.8,956.2,Cancelled,3
+ECO-00138,2026-03-17,CUST-0212,Pune,Sports,Football,Mobile App,Net Banking,4,5626,0.15,19128.4,15135.84,3992.56,Cancelled,5
+ECO-00796,2026-03-17,CUST-0137,Hyderabad,Fashion,Jeans,Mobile App,Credit Card,4,6830,0.25,20490.0,16631.83,3858.17,Returned,8
+ECO-00598,2026-03-18,CUST-0147,Mumbai,Sports,Yoga Mat,Mobile App,Credit Card,3,5689,0.1,15360.3,13801.07,1559.23,Delivered,5
+ECO-00125,2026-03-19,CUST-0198,Kolkata,Electronics,Laptop,Marketplace,Debit Card,4,20764,0.15,70597.6,59394.67,11202.93,Shipped,5
+ECO-00582,2026-03-20,CUST-0143,Thane,Beauty,Shampoo,Marketplace,UPI,5,6752,0.1,30384.0,22415.25,7968.75,Delivered,7
+ECO-00365,2026-03-20,CUST-0047,Nagpur,Beauty,Face Wash,Mobile App,UPI,4,8953,0.0,35812.0,27339.8,8472.2,Delivered,1
+ECO-00194,2026-03-20,CUST-0027,Bengaluru,Beauty,Face Wash,Mobile App,UPI,2,4350,0.1,7830.0,7120.47,709.53,Delivered,1
+ECO-00275,2026-03-21,CUST-0132,Bengaluru,Sports,Dumbbells,Marketplace,Net Banking,5,1635,0.15,6948.75,5676.9,1271.85,Delivered,2
+ECO-00440,2026-03-21,CUST-0062,Thane,Home,Cookware,Store,Debit Card,2,8580,0.0,17160.0,9764.93,7395.07,Returned,7
+ECO-00489,2026-03-21,CUST-0071,Bengaluru,Sports,Running Shoes,Mobile App,Net Banking,5,2659,0.0,13295.0,8950.91,4344.09,Delivered,2
+ECO-00419,2026-03-22,CUST-0202,Nashik,Sports,Dumbbells,Website,UPI,1,5505,0.1,4954.5,3540.45,1414.05,Returned,3
+ECO-00187,2026-03-22,CUST-0195,Delhi,Fashion,Handbag,Website,Cash on Delivery,2,8460,0.0,16920.0,9810.17,7109.83,Delivered,3
+ECO-00266,2026-03-22,CUST-0183,Chennai,Beauty,Perfume,Website,Credit Card,4,6064,0.2,19404.8,13645.51,5759.29,Delivered,4
+ECO-00085,2026-03-24,CUST-0146,Nagpur,Sports,Cricket Bat,Marketplace,Cash on Delivery,2,632,0.0,1264.0,816.47,447.53,Shipped,7
+ECO-00327,2026-03-25,CUST-0158,Nashik,Sports,Dumbbells,Marketplace,Cash on Delivery,1,4236,0.0,4236.0,3079.87,1156.13,Delivered,4
+ECO-00569,2026-03-25,CUST-0024,Mumbai,Home,Lamp,Store,Debit Card,4,3400,0.25,10200.0,8144.37,2055.63,Returned,7
+ECO-00643,2026-03-25,CUST-0012,Kolkata,Beauty,Perfume,Marketplace,Debit Card,3,2288,0.2,5491.2,4897.28,593.92,Cancelled,2
+ECO-00146,2026-03-30,CUST-0248,Chennai,Beauty,Sunscreen,Website,Net Banking,1,1073,0.15,912.05,636.07,275.98,Delivered,7
+ECO-00704,2026-03-30,CUST-0138,Pune,Sports,Cricket Bat,Mobile App,Credit Card,4,836,0.25,2508.0,2758.01,-250.01,Shipped,3
+ECO-00663,2026-03-30,CUST-0221,Nashik,Home,Bedsheet,Website,Debit Card,4,2722,0.1,9799.2,6389.13,3410.07,Delivered,6
+ECO-00753,2026-03-31,CUST-0242,Thane,Beauty,Sunscreen,Marketplace,UPI,2,8814,0.2,14102.4,14009.48,92.92,Returned,6
+ECO-00162,2026-03-31,CUST-0224,Kolkata,Beauty,Perfume,Mobile App,Credit Card,2,991,0.25,1486.5,1419.69,66.81,Cancelled,6
+ECO-00297,2026-03-31,CUST-0070,Chennai,Fashion,Jacket,Marketplace,Cash on Delivery,1,2750,0.15,2337.5,2149.91,187.59,Returned,5
+ECO-00186,2026-04-01,CUST-0145,Kolkata,Fashion,Handbag,Website,Debit Card,4,8466,0.25,25398.0,23542.85,1855.15,Delivered,1
+ECO-00116,2026-04-01,CUST-0127,Mumbai,Electronics,Laptop,Store,Credit Card,3,44641,0.0,133923.0,111624.73,22298.27,Delivered,1
+ECO-00296,2026-04-02,CUST-0104,Mumbai,Sports,Cricket Bat,Website,Cash on Delivery,4,462,0.0,1848.0,1513.58,334.42,Returned,7
+ECO-00665,2026-04-02,CUST-0157,Mumbai,Fashion,T-Shirt,Website,Credit Card,3,8286,0.1,22372.2,14122.28,8249.92,Delivered,7
+ECO-00785,2026-04-04,CUST-0144,Nagpur,Fashion,T-Shirt,Mobile App,Debit Card,1,4695,0.0,4695.0,2676.06,2018.94,Returned,1
+ECO-00191,2026-04-05,CUST-0067,Nashik,Beauty,Shampoo,Marketplace,UPI,4,4507,0.2,14422.4,10208.24,4214.16,Delivered,2
+ECO-00557,2026-04-05,CUST-0230,Chennai,Electronics,Smartwatch,Store,Credit Card,1,30865,0.2,24692.0,21424.05,3267.95,Cancelled,4
+ECO-00137,2026-04-05,CUST-0028,Thane,Electronics,Smartphone,Mobile App,Credit Card,2,57971,0.05,110144.9,67439.93,42704.97,Shipped,3
+ECO-00212,2026-04-05,CUST-0023,Kolkata,Home,Cookware,Mobile App,Cash on Delivery,2,3709,0.1,6676.2,4470.11,2206.09,Cancelled,3
+ECO-00719,2026-04-05,CUST-0182,Kolkata,Sports,Yoga Mat,Mobile App,Credit Card,4,5567,0.15,18927.8,17316.62,1611.18,Delivered,8
+ECO-00609,2026-04-07,CUST-0018,Nashik,Fashion,Jeans,Mobile App,Credit Card,4,5277,0.0,21108.0,14183.0,6925.0,Shipped,8
+ECO-00369,2026-04-08,CUST-0099,Nagpur,Home,Lamp,Website,Debit Card,1,7056,0.0,7056.0,4221.92,2834.08,Delivered,8
+ECO-00625,2026-04-08,CUST-0185,Nagpur,Electronics,Tablet,Mobile App,Credit Card,5,18852,0.0,94260.0,57264.52,36995.48,Delivered,1
+ECO-00596,2026-04-10,CUST-0185,Bengaluru,Home,Storage Rack,Store,Credit Card,4,3185,0.0,12740.0,9314.08,3425.92,Delivered,6
+ECO-00610,2026-04-10,CUST-0226,Kolkata,Fashion,Handbag,Store,Credit Card,2,6431,0.1,11575.8,10054.34,1521.46,Cancelled,2
+ECO-00343,2026-04-11,CUST-0099,Chennai,Electronics,Smartwatch,Mobile App,Credit Card,1,55846,0.25,41884.5,44071.28,-2186.78,Returned,6
+ECO-00638,2026-04-12,CUST-0147,Mumbai,Beauty,Perfume,Store,Debit Card,5,4847,0.2,19388.0,14464.47,4923.53,Delivered,3
+ECO-00341,2026-04-14,CUST-0250,Pune,Fashion,Sneakers,Store,Debit Card,1,1676,0.2,1340.8,963.57,377.23,Returned,8
+ECO-00629,2026-04-14,CUST-0176,Delhi,Electronics,Tablet,Store,UPI,2,22742,0.0,45484.0,32745.95,12738.05,Returned,6
+ECO-00325,2026-04-15,CUST-0216,Kolkata,Fashion,Handbag,Mobile App,Cash on Delivery,5,5636,0.25,21135.0,15920.54,5214.46,Cancelled,3
+ECO-00402,2026-04-16,CUST-0165,Chennai,Beauty,Face Wash,Store,Debit Card,2,8959,0.0,17918.0,15174.98,2743.02,Delivered,7
+ECO-00284,2026-04-16,CUST-0066,Chennai,Sports,Dumbbells,Website,Credit Card,2,3680,0.15,6256.0,4933.66,1322.34,Shipped,2
+ECO-00083,2026-04-16,CUST-0054,Nagpur,Beauty,Shampoo,Store,Debit Card,1,1102,0.05,1046.9,870.85,176.05,Delivered,1
+ECO-00414,2026-04-17,CUST-0081,Chennai,Fashion,Jacket,Mobile App,Credit Card,3,2752,0.1,7430.4,5115.26,2315.14,Delivered,4
+ECO-00154,2026-04-18,CUST-0150,Hyderabad,Electronics,Tablet,Website,UPI,3,38363,0.15,97825.65,95448.56,2377.09,Delivered,1
+ECO-00541,2026-04-18,CUST-0082,Thane,Sports,Cricket Bat,Mobile App,UPI,4,913,0.2,2921.6,2621.3,300.3,Cancelled,8
+ECO-00295,2026-04-19,CUST-0090,Bengaluru,Beauty,Shampoo,Mobile App,UPI,1,1158,0.1,1042.2,722.17,320.03,Delivered,4
+ECO-00317,2026-04-20,CUST-0226,Kolkata,Electronics,Tablet,Store,Credit Card,3,35285,0.25,79391.25,81886.3,-2495.05,Returned,2
+ECO-00110,2026-04-20,CUST-0216,Chennai,Fashion,Jacket,Store,Credit Card,1,2350,0.1,2115.0,1826.48,288.52,Delivered,6
+ECO-00543,2026-04-23,CUST-0171,Kolkata,Fashion,Jacket,Store,Credit Card,3,2310,0.05,6583.5,5503.65,1079.85,Delivered,8
+ECO-00312,2026-04-25,CUST-0114,Delhi,Beauty,Sunscreen,Mobile App,UPI,5,2697,0.05,12810.75,10170.1,2640.65,Delivered,5
+ECO-00030,2026-04-25,CUST-0129,Nashik,Home,Lamp,Mobile App,Credit Card,2,1447,0.0,2894.0,2023.82,870.18,Delivered,6
+ECO-00334,2026-04-25,CUST-0114,Chennai,Home,Lamp,Website,Net Banking,4,6710,0.1,24156.0,17841.14,6314.86,Shipped,5
+ECO-00321,2026-04-26,CUST-0076,Mumbai,Home,Blender,Marketplace,Cash on Delivery,1,4075,0.05,3871.25,2839.92,1031.33,Delivered,4
+ECO-00408,2026-04-27,CUST-0237,Chennai,Electronics,Tablet,Mobile App,Cash on Delivery,1,48196,0.05,45786.2,33166.28,12619.92,Cancelled,7
+ECO-00422,2026-04-29,CUST-0156,Kolkata,Home,Bedsheet,Marketplace,UPI,3,8675,0.15,22121.25,14352.42,7768.83,Delivered,2
+ECO-00446,2026-04-29,CUST-0228,Kolkata,Home,Lamp,Mobile App,Credit Card,2,5197,0.1,9354.6,8790.72,563.88,Delivered,2
+ECO-00690,2026-05-01,CUST-0116,Hyderabad,Home,Storage Rack,Store,Net Banking,4,1541,0.05,5855.8,5171.89,683.91,Delivered,6
+ECO-00418,2026-05-02,CUST-0005,Pune,Fashion,Sneakers,Mobile App,Net Banking,3,3496,0.15,8914.8,8868.53,46.27,Cancelled,7
+ECO-00053,2026-05-03,CUST-0104,Thane,Home,Cookware,Marketplace,Debit Card,1,3820,0.15,3247.0,2157.97,1089.03,Delivered,7
+ECO-00210,2026-05-03,CUST-0212,Nagpur,Electronics,Laptop,Marketplace,Net Banking,4,30775,0.25,92325.0,83700.84,8624.16,Returned,7
+ECO-00234,2026-05-05,CUST-0184,Hyderabad,Electronics,Smartwatch,Store,Credit Card,2,47975,0.25,71962.5,61624.93,10337.57,Delivered,8
+ECO-00673,2026-05-06,CUST-0069,Nashik,Beauty,Shampoo,Website,Cash on Delivery,5,3625,0.0,18125.0,12078.96,6046.04,Delivered,4
+ECO-00207,2026-05-06,CUST-0109,Pune,Electronics,Smartphone,Mobile App,UPI,2,18579,0.15,31584.3,31149.86,434.44,Delivered,4
+ECO-00706,2026-05-07,CUST-0022,Delhi,Home,Bedsheet,Store,Cash on Delivery,2,5335,0.1,9603.0,6057.41,3545.59,Returned,2
+ECO-00421,2026-05-07,CUST-0083,Hyderabad,Fashion,Sneakers,Store,Cash on Delivery,5,7787,0.1,35041.5,29166.09,5875.41,Shipped,1
+ECO-00005,2026-05-08,CUST-0239,Pune,Electronics,Tablet,Website,Cash on Delivery,4,23372,0.2,74790.4,72857.32,1933.08,Delivered,8
+ECO-00066,2026-05-09,CUST-0042,Nashik,Sports,Yoga Mat,Marketplace,Cash on Delivery,3,3131,0.0,9393.0,6709.07,2683.93,Delivered,1
+ECO-00136,2026-05-09,CUST-0126,Thane,Sports,Running Shoes,Mobile App,Credit Card,3,7977,0.25,17948.25,14819.66,3128.59,Returned,4
+ECO-00772,2026-05-11,CUST-0221,Kolkata,Home,Bedsheet,Website,UPI,5,3858,0.0,19290.0,13521.89,5768.11,Delivered,2
+ECO-00474,2026-05-12,CUST-0126,Kolkata,Electronics,Laptop,Mobile App,Cash on Delivery,5,56968,0.0,284840.0,198508.98,86331.02,Delivered,4
+ECO-00702,2026-05-12,CUST-0165,Nashik,Home,Storage Rack,Marketplace,Debit Card,5,4959,0.15,21075.75,17378.7,3697.05,Cancelled,2
+ECO-00694,2026-05-15,CUST-0206,Thane,Electronics,Smartphone,Store,Net Banking,3,21282,0.1,57461.4,43680.99,13780.41,Delivered,8
+ECO-00472,2026-05-15,CUST-0060,Hyderabad,Home,Blender,Store,Cash on Delivery,1,8110,0.1,7299.0,5814.77,1484.23,Returned,1
+ECO-00530,2026-05-16,CUST-0160,Bengaluru,Fashion,Handbag,Website,Debit Card,5,3294,0.1,14823.0,9474.08,5348.92,Delivered,6
+ECO-00072,2026-05-16,CUST-0175,Nashik,Sports,Football,Store,Credit Card,1,3918,0.15,3330.3,2671.86,658.44,Delivered,3
+ECO-00774,2026-05-17,CUST-0115,Pune,Beauty,Moisturizer,Store,UPI,3,6109,0.05,17410.65,14567.74,2842.91,Returned,1
+ECO-00390,2026-05-17,CUST-0158,Nashik,Electronics,Smartphone,Website,Credit Card,3,44610,0.15,113755.5,94114.93,19640.57,Delivered,6
+ECO-00176,2026-05-17,CUST-0194,Pune,Fashion,Jeans,Mobile App,UPI,3,1329,0.0,3987.0,3199.78,787.22,Delivered,5
+ECO-00558,2026-05-19,CUST-0189,Thane,Home,Cookware,Store,Cash on Delivery,4,6277,0.15,21341.8,21184.42,157.38,Cancelled,7
+ECO-00316,2026-05-21,CUST-0091,Bengaluru,Electronics,Headphones,Mobile App,Credit Card,4,57446,0.05,218294.8,192227.48,26067.32,Returned,8
+ECO-00669,2026-05-22,CUST-0218,Nagpur,Fashion,Jacket,Store,Cash on Delivery,2,8380,0.2,13408.0,12050.17,1357.83,Delivered,6
+ECO-00479,2026-05-22,CUST-0152,Nashik,Sports,Football,Marketplace,UPI,3,3467,0.25,7800.75,8457.92,-657.17,Returned,2
+ECO-00006,2026-05-22,CUST-0005,Delhi,Home,Cookware,Store,Debit Card,3,6697,0.05,19086.45,14736.84,4349.61,Cancelled,4
+ECO-00289,2026-05-22,CUST-0245,Hyderabad,Electronics,Laptop,Marketplace,Net Banking,5,38560,0.25,144600.0,116844.12,27755.88,Cancelled,5
+ECO-00462,2026-05-23,CUST-0163,Nashik,Beauty,Perfume,Website,Cash on Delivery,5,683,0.25,2561.25,2600.22,-38.97,Delivered,8
+ECO-00783,2026-05-24,CUST-0192,Hyderabad,Beauty,Perfume,Mobile App,Debit Card,2,6052,0.1,10893.6,6833.88,4059.72,Delivered,8
+ECO-00695,2026-05-24,CUST-0106,Hyderabad,Beauty,Perfume,Marketplace,Net Banking,1,1480,0.05,1406.0,1213.03,192.97,Delivered,8
+ECO-00374,2026-05-25,CUST-0085,Hyderabad,Beauty,Moisturizer,Website,Credit Card,4,4646,0.05,17654.8,12108.53,5546.27,Delivered,6
+ECO-00743,2026-05-26,CUST-0016,Nashik,Home,Lamp,Store,Debit Card,5,750,0.1,3375.0,2789.43,585.57,Delivered,8
+ECO-00538,2026-05-27,CUST-0022,Bengaluru,Home,Cookware,Marketplace,Net Banking,3,1008,0.05,2872.8,2347.62,525.18,Delivered,3
+ECO-00311,2026-05-27,CUST-0194,Bengaluru,Beauty,Moisturizer,Website,Cash on Delivery,4,5445,0.15,18513.0,15066.84,3446.16,Delivered,4
+ECO-00502,2026-05-28,CUST-0143,Bengaluru,Fashion,T-Shirt,Marketplace,Debit Card,2,3965,0.2,6344.0,5319.1,1024.9,Returned,4
+ECO-00308,2026-05-28,CUST-0240,Nashik,Electronics,Laptop,Mobile App,Cash on Delivery,5,44518,0.05,211460.5,170316.12,41144.38,Delivered,5
+ECO-00407,2026-05-29,CUST-0091,Bengaluru,Electronics,Headphones,Store,UPI,1,36065,0.25,27048.75,24202.13,2846.62,Returned,2
+ECO-00727,2026-05-29,CUST-0016,Nagpur,Beauty,Perfume,Store,Net Banking,2,4908,0.15,8343.6,5758.47,2585.13,Delivered,5
+ECO-00627,2026-05-31,CUST-0022,Pune,Home,Blender,Mobile App,UPI,2,1553,0.25,2329.5,2132.7,196.8,Cancelled,4
+ECO-00249,2026-05-31,CUST-0044,Chennai,Fashion,T-Shirt,Marketplace,UPI,5,272,0.05,1292.0,886.42,405.58,Cancelled,4
+ECO-00285,2026-06-01,CUST-0134,Chennai,Sports,Yoga Mat,Mobile App,Net Banking,5,2378,0.05,11295.5,7479.07,3816.43,Returned,3
+ECO-00158,2026-06-01,CUST-0054,Kolkata,Electronics,Headphones,Mobile App,Cash on Delivery,5,21620,0.1,97290.0,86893.34,10396.66,Cancelled,7
+ECO-00482,2026-06-02,CUST-0197,Mumbai,Electronics,Tablet,Website,Credit Card,5,56669,0.25,212508.75,214467.78,-1959.03,Returned,3
+ECO-00211,2026-06-03,CUST-0026,Delhi,Sports,Football,Store,Debit Card,4,976,0.0,3904.0,3005.56,898.44,Delivered,1
+ECO-00504,2026-06-05,CUST-0131,Hyderabad,Home,Storage Rack,Store,UPI,3,7177,0.0,21531.0,17511.89,4019.11,Delivered,2
+ECO-00507,2026-06-05,CUST-0191,Pune,Electronics,Smartphone,Website,Cash on Delivery,3,6945,0.25,15626.25,12029.67,3596.58,Delivered,2
+ECO-00680,2026-06-06,CUST-0156,Hyderabad,Electronics,Smartphone,Mobile App,Cash on Delivery,4,6824,0.05,25931.2,16371.57,9559.63,Returned,7
+ECO-00581,2026-06-06,CUST-0079,Delhi,Fashion,Sneakers,Store,Net Banking,1,1333,0.2,1066.4,900.1,166.3,Cancelled,1
+ECO-00427,2026-06-08,CUST-0083,Nashik,Sports,Running Shoes,Store,UPI,5,4284,0.25,16065.0,12306.56,3758.44,Returned,6
+ECO-00364,2026-06-11,CUST-0226,Delhi,Beauty,Shampoo,Website,Credit Card,3,4363,0.15,11125.65,7945.09,3180.56,Delivered,1
+ECO-00224,2026-06-11,CUST-0011,Mumbai,Beauty,Face Wash,Mobile App,Cash on Delivery,4,822,0.15,2794.8,2672.35,122.45,Delivered,8
+ECO-00016,2026-06-13,CUST-0184,Bengaluru,Electronics,Laptop,Website,Net Banking,2,13530,0.1,24354.0,21549.44,2804.56,Cancelled,2
+ECO-00279,2026-06-13,CUST-0238,Thane,Home,Blender,Mobile App,Credit Card,3,1028,0.05,2929.8,1983.09,946.71,Delivered,5
+ECO-00492,2026-06-14,CUST-0120,Mumbai,Beauty,Face Wash,Mobile App,UPI,4,565,0.2,1808.0,1815.42,-7.42,Delivered,8
+ECO-00175,2026-06-16,CUST-0128,Mumbai,Electronics,Tablet,Mobile App,Credit Card,2,53210,0.0,106420.0,78397.0,28023.0,Returned,7
+ECO-00122,2026-06-17,CUST-0128,Bengaluru,Home,Cookware,Marketplace,UPI,5,350,0.15,1487.5,972.79,514.71,Cancelled,5
+ECO-00438,2026-06-17,CUST-0174,Pune,Electronics,Smartwatch,Marketplace,Debit Card,4,20413,0.1,73486.8,59462.43,14024.37,Cancelled,1
+ECO-00214,2026-06-17,CUST-0078,Delhi,Electronics,Smartwatch,Mobile App,Credit Card,1,1760,0.1,1584.0,1428.3,155.7,Delivered,1
+ECO-00447,2026-06-17,CUST-0226,Hyderabad,Electronics,Laptop,Mobile App,Credit Card,5,24171,0.2,96684.0,78188.51,18495.49,Delivered,7
+ECO-00372,2026-06-20,CUST-0201,Nagpur,Fashion,Jeans,Marketplace,UPI,5,8342,0.05,39624.5,31917.22,7707.28,Cancelled,3
+ECO-00733,2026-06-21,CUST-0090,Bengaluru,Beauty,Moisturizer,Marketplace,UPI,3,5047,0.25,11355.75,8939.41,2416.34,Cancelled,4
+ECO-00506,2026-06-21,CUST-0156,Delhi,Beauty,Moisturizer,Marketplace,Credit Card,1,4846,0.25,3634.5,3174.02,460.48,Returned,8
+ECO-00790,2026-06-21,CUST-0135,Hyderabad,Sports,Running Shoes,Marketplace,Net Banking,5,8874,0.0,44370.0,26578.57,17791.43,Delivered,1
+ECO-00570,2026-06-21,CUST-0086,Nashik,Home,Lamp,Marketplace,Net Banking,1,1250,0.2,1000.0,965.34,34.66,Shipped,2
+ECO-00271,2026-06-25,CUST-0154,Bengaluru,Electronics,Tablet,Store,UPI,2,11330,0.2,18128.0,13277.8,4850.2,Delivered,8
+ECO-00652,2026-06-28,CUST-0145,Hyderabad,Sports,Cricket Bat,Mobile App,UPI,5,8050,0.15,34212.5,25854.17,8358.33,Cancelled,1
+ECO-00698,2026-06-29,CUST-0191,Chennai,Fashion,Handbag,Mobile App,Net Banking,2,6887,0.0,13774.0,9401.42,4372.58,Returned,3
+ECO-00277,2026-06-30,CUST-0078,Bengaluru,Fashion,Sneakers,Store,UPI,1,1925,0.05,1828.75,1197.08,631.67,Delivered,3
+ECO-00496,2026-07-01,CUST-0157,Kolkata,Fashion,Jeans,Store,Credit Card,3,5895,0.0,17685.0,14245.02,3439.98,Delivered,8
+ECO-00524,2026-07-02,CUST-0116,Kolkata,Fashion,Sneakers,Mobile App,UPI,5,8056,0.15,34238.0,30999.55,3238.45,Cancelled,5
+ECO-00023,2026-07-02,CUST-0233,Thane,Sports,Football,Mobile App,Net Banking,5,1558,0.1,7011.0,5768.9,1242.1,Delivered,2
+ECO-00547,2026-07-02,CUST-0007,Bengaluru,Sports,Dumbbells,Website,Credit Card,3,7873,0.2,18895.2,18744.46,150.74,Cancelled,1
+ECO-00192,2026-07-06,CUST-0248,Chennai,Electronics,Tablet,Website,Net Banking,3,39249,0.1,105972.3,71060.65,34911.65,Delivered,2
+ECO-00759,2026-07-07,CUST-0017,Hyderabad,Electronics,Tablet,Store,Debit Card,5,48927,0.15,207939.75,191666.26,16273.49,Shipped,3
+ECO-00555,2026-07-08,CUST-0228,Nashik,Sports,Yoga Mat,Store,Net Banking,1,3819,0.0,3819.0,2415.88,1403.12,Returned,4
+ECO-00258,2026-07-08,CUST-0057,Nashik,Sports,Cricket Bat,Marketplace,Credit Card,4,2512,0.25,7536.0,7663.93,-127.93,Returned,7
+ECO-00594,2026-07-08,CUST-0091,Bengaluru,Home,Bedsheet,Marketplace,Cash on Delivery,5,6102,0.2,24408.0,19292.51,5115.49,Delivered,6
+ECO-00352,2026-07-11,CUST-0169,Pune,Fashion,Jeans,Mobile App,Debit Card,4,5781,0.0,23124.0,18439.89,4684.11,Delivered,7
+ECO-00508,2026-07-11,CUST-0141,Pune,Sports,Cricket Bat,Store,Cash on Delivery,1,1937,0.0,1937.0,1086.84,850.16,Shipped,2
+ECO-00231,2026-07-16,CUST-0208,Mumbai,Electronics,Tablet,Website,Credit Card,5,58646,0.1,263907.0,213968.82,49938.18,Delivered,6
+ECO-00045,2026-07-17,CUST-0173,Chennai,Fashion,Sneakers,Website,Credit Card,4,4175,0.05,15865.0,10139.48,5725.52,Delivered,5
+ECO-00517,2026-07-18,CUST-0147,Hyderabad,Beauty,Sunscreen,Mobile App,Debit Card,5,707,0.1,3181.5,2892.96,288.54,Shipped,2
+ECO-00215,2026-07-19,CUST-0040,Kolkata,Fashion,T-Shirt,Mobile App,Net Banking,5,7911,0.1,35599.5,28945.33,6654.17,Cancelled,6
+ECO-00693,2026-07-20,CUST-0163,Bengaluru,Fashion,Jacket,Store,Credit Card,2,5389,0.25,8083.5,7414.91,668.59,Shipped,7
+ECO-00671,2026-07-21,CUST-0083,Mumbai,Fashion,Sneakers,Website,UPI,4,1095,0.2,3504.0,2802.2,701.8,Returned,2
+ECO-00728,2026-07-21,CUST-0001,Bengaluru,Electronics,Smartphone,Mobile App,Debit Card,3,53958,0.25,121405.5,119439.58,1965.92,Returned,3
+ECO-00203,2026-07-21,CUST-0212,Nagpur,Electronics,Smartphone,Marketplace,UPI,3,33452,0.05,95338.2,76954.72,18383.48,Delivered,2
+ECO-00197,2026-07-21,CUST-0126,Kolkata,Beauty,Face Wash,Website,Credit Card,2,1577,0.2,2523.2,1896.92,626.28,Delivered,4
+ECO-00209,2026-07-22,CUST-0093,Bengaluru,Electronics,Headphones,Store,Cash on Delivery,1,9242,0.05,8779.9,7610.48,1169.42,Delivered,1
+ECO-00238,2026-07-23,CUST-0127,Hyderabad,Sports,Running Shoes,Website,Debit Card,5,7616,0.1,34272.0,27074.07,7197.93,Delivered,2
+ECO-00025,2026-07-23,CUST-0195,Chennai,Electronics,Headphones,Website,UPI,2,43433,0.15,73836.1,59631.32,14204.78,Returned,8
+ECO-00632,2026-07-23,CUST-0215,Nashik,Home,Blender,Marketplace,UPI,2,1750,0.2,2800.0,2189.11,610.89,Returned,6
+ECO-00697,2026-07-25,CUST-0008,Hyderabad,Electronics,Tablet,Marketplace,Credit Card,1,58419,0.05,55498.05,33767.37,21730.68,Shipped,7
+ECO-00346,2026-07-25,CUST-0130,Pune,Fashion,Sneakers,Mobile App,UPI,1,3741,0.15,3179.85,2849.13,330.72,Returned,5
+ECO-00303,2026-07-26,CUST-0094,Thane,Electronics,Smartphone,Website,Debit Card,1,19733,0.0,19733.0,13236.98,6496.02,Returned,3
+ECO-00500,2026-07-26,CUST-0016,Nashik,Beauty,Shampoo,Website,Net Banking,3,7224,0.15,18421.2,17097.93,1323.27,Delivered,6
+ECO-00183,2026-07-26,CUST-0211,Bengaluru,Sports,Yoga Mat,Website,Credit Card,3,5719,0.2,13725.6,12430.03,1295.57,Delivered,6
+ECO-00057,2026-07-27,CUST-0014,Pune,Beauty,Face Wash,Store,Debit Card,2,5947,0.25,8920.5,8727.7,192.8,Returned,1
+ECO-00111,2026-07-31,CUST-0129,Bengaluru,Beauty,Sunscreen,Website,Cash on Delivery,2,3882,0.05,7375.8,5319.17,2056.63,Delivered,8
+ECO-00185,2026-08-02,CUST-0232,Nashik,Sports,Running Shoes,Mobile App,UPI,1,1559,0.0,1559.0,1230.23,328.77,Delivered,7
+ECO-00330,2026-08-05,CUST-0135,Nagpur,Beauty,Face Wash,Mobile App,Debit Card,5,7683,0.0,38415.0,26620.71,11794.29,Shipped,2
+ECO-00455,2026-08-06,CUST-0238,Chennai,Electronics,Smartwatch,Marketplace,Net Banking,1,24252,0.1,21826.8,18502.86,3323.94,Shipped,8
+ECO-00270,2026-08-06,CUST-0027,Chennai,Electronics,Smartphone,Website,Net Banking,3,24894,0.1,67213.8,49079.02,18134.78,Delivered,4
+ECO-00363,2026-08-07,CUST-0175,Bengaluru,Beauty,Sunscreen,Website,Debit Card,1,564,0.05,535.8,448.25,87.55,Cancelled,1
+ECO-00435,2026-08-07,CUST-0191,Mumbai,Home,Bedsheet,Mobile App,Debit Card,3,5622,0.15,14336.1,13256.18,1079.92,Delivered,8
+ECO-00514,2026-08-08,CUST-0062,Hyderabad,Fashion,T-Shirt,Store,Debit Card,5,5641,0.15,23974.25,17556.95,6417.3,Returned,2
+ECO-00178,2026-08-08,CUST-0089,Kolkata,Electronics,Tablet,Store,Debit Card,5,3553,0.1,15988.5,11046.69,4941.81,Shipped,7
+ECO-00616,2026-08-11,CUST-0223,Chennai,Sports,Dumbbells,Website,Net Banking,1,7964,0.15,6769.4,5177.3,1592.1,Delivered,6
+ECO-00227,2026-08-12,CUST-0051,Mumbai,Beauty,Perfume,Website,Debit Card,1,8559,0.1,7703.1,6538.75,1164.35,Cancelled,2
+ECO-00242,2026-08-13,CUST-0159,Pune,Beauty,Sunscreen,Mobile App,Net Banking,2,8483,0.25,12724.5,12260.42,464.08,Delivered,3
+ECO-00007,2026-08-16,CUST-0064,Pune,Sports,Running Shoes,Marketplace,Debit Card,5,2055,0.1,9247.5,5991.65,3255.85,Cancelled,3
+ECO-00659,2026-08-16,CUST-0068,Nashik,Fashion,Sneakers,Mobile App,UPI,5,4725,0.25,17718.75,17106.6,612.15,Shipped,1
+ECO-00384,2026-08-17,CUST-0174,Pune,Sports,Yoga Mat,Marketplace,Credit Card,2,495,0.1,891.0,810.11,80.89,Shipped,2
+ECO-00740,2026-08-17,CUST-0191,Nagpur,Electronics,Smartphone,Website,Cash on Delivery,3,47374,0.2,113697.6,86997.24,26700.36,Delivered,5
+ECO-00578,2026-08-17,CUST-0083,Kolkata,Home,Cookware,Website,Credit Card,5,5336,0.05,25346.0,21523.35,3822.65,Returned,1
+ECO-00333,2026-08-18,CUST-0208,Bengaluru,Fashion,Jacket,Website,UPI,4,2165,0.05,8227.0,5227.98,2999.02,Delivered,3
+ECO-00357,2026-08-18,CUST-0091,Chennai,Fashion,Jeans,Mobile App,Debit Card,1,6088,0.25,4566.0,5048.37,-482.37,Delivered,5
+ECO-00628,2026-08-19,CUST-0241,Nagpur,Fashion,Jacket,Mobile App,Cash on Delivery,1,1061,0.1,954.9,726.16,228.74,Delivered,2
+ECO-00225,2026-08-20,CUST-0179,Nashik,Electronics,Smartphone,Marketplace,UPI,3,47780,0.2,114672.0,109011.15,5660.85,Shipped,5
+ECO-00293,2026-08-20,CUST-0149,Thane,Beauty,Perfume,Mobile App,Cash on Delivery,3,7909,0.1,21354.3,15728.49,5625.81,Delivered,8
+ECO-00687,2026-08-23,CUST-0242,Hyderabad,Fashion,T-Shirt,Mobile App,UPI,3,7135,0.1,19264.5,15183.3,4081.2,Returned,7
+ECO-00163,2026-08-24,CUST-0112,Kolkata,Fashion,Handbag,Website,UPI,1,2126,0.1,1913.4,1550.54,362.86,Returned,6
+ECO-00073,2026-08-25,CUST-0189,Bengaluru,Fashion,Jacket,Mobile App,Net Banking,5,8305,0.05,39448.75,25961.2,13487.55,Delivered,4
+ECO-00386,2026-08-26,CUST-0187,Nashik,Home,Bedsheet,Website,Credit Card,2,3775,0.05,7172.5,6081.47,1091.03,Delivered,3
+ECO-00709,2026-08-26,CUST-0249,Bengaluru,Electronics,Smartwatch,Store,Net Banking,3,40523,0.05,115490.55,89356.65,26133.9,Delivered,5
+ECO-00079,2026-08-28,CUST-0119,Chennai,Home,Cookware,Store,Credit Card,1,2818,0.1,2536.2,2344.24,191.96,Delivered,6
+ECO-00135,2026-08-29,CUST-0045,Delhi,Electronics,Laptop,Store,Cash on Delivery,4,10677,0.2,34166.4,35033.87,-867.47,Delivered,7
+ECO-00180,2026-08-31,CUST-0095,Nashik,Beauty,Face Wash,Website,Cash on Delivery,1,7513,0.05,7137.35,6263.59,873.76,Shipped,2
+ECO-00730,2026-08-31,CUST-0243,Kolkata,Fashion,T-Shirt,Website,Debit Card,4,1736,0.2,5555.2,3837.98,1717.22,Cancelled,7
+ECO-00735,2026-09-01,CUST-0210,Thane,Home,Lamp,Marketplace,Net Banking,5,1397,0.2,5588.0,4359.15,1228.85,Delivered,3
+ECO-00090,2026-09-05,CUST-0114,Chennai,Fashion,Sneakers,Website,Debit Card,5,4395,0.2,17580.0,14506.26,3073.74,Shipped,4
+ECO-00470,2026-09-05,CUST-0135,Bengaluru,Electronics,Smartwatch,Store,Debit Card,2,31279,0.1,56302.2,50945.08,5357.12,Delivered,2
+ECO-00458,2026-09-06,CUST-0058,Delhi,Electronics,Tablet,Website,Debit Card,2,10910,0.15,18547.0,17744.54,802.46,Returned,1
+ECO-00040,2026-09-06,CUST-0043,Nagpur,Sports,Yoga Mat,Marketplace,Cash on Delivery,2,7802,0.1,14043.6,9311.32,4732.28,Delivered,2
+ECO-00282,2026-09-08,CUST-0064,Pune,Beauty,Shampoo,Mobile App,Credit Card,3,7254,0.2,17409.6,16896.09,513.51,Delivered,1
+ECO-00248,2026-09-08,CUST-0182,Mumbai,Fashion,Handbag,Mobile App,Cash on Delivery,2,1094,0.1,1969.2,1835.06,134.14,Shipped,8
+ECO-00532,2026-09-08,CUST-0156,Hyderabad,Fashion,T-Shirt,Mobile App,Credit Card,3,5456,0.2,13094.4,10854.05,2240.35,Delivered,5
+ECO-00782,2026-09-10,CUST-0057,Nagpur,Beauty,Face Wash,Store,Credit Card,2,5019,0.25,7528.5,5835.0,1693.5,Shipped,2
+ECO-00637,2026-09-11,CUST-0030,Nashik,Fashion,Jacket,Mobile App,Debit Card,5,5972,0.0,29860.0,22508.12,7351.88,Delivered,1
+ECO-00328,2026-09-11,CUST-0026,Nashik,Fashion,Handbag,Marketplace,Debit Card,1,2957,0.2,2365.6,2276.25,89.35,Delivered,8
+ECO-00529,2026-09-11,CUST-0249,Hyderabad,Fashion,Sneakers,Marketplace,Debit Card,5,1977,0.15,8402.25,5957.44,2444.81,Delivered,4
+ECO-00344,2026-09-12,CUST-0139,Pune,Beauty,Sunscreen,Website,Credit Card,4,1162,0.1,4183.2,3141.42,1041.78,Delivered,4
+ECO-00198,2026-09-12,CUST-0228,Thane,Fashion,Sneakers,Store,Cash on Delivery,1,2186,0.0,2186.0,1548.58,637.42,Returned,5
+ECO-00763,2026-09-12,CUST-0066,Delhi,Fashion,T-Shirt,Website,Credit Card,5,2859,0.2,11436.0,10154.71,1281.29,Shipped,5
+ECO-00765,2026-09-12,CUST-0032,Hyderabad,Electronics,Tablet,Store,Cash on Delivery,3,25936,0.05,73917.6,51250.78,22666.82,Returned,5
+ECO-00789,2026-09-14,CUST-0104,Bengaluru,Sports,Dumbbells,Website,Cash on Delivery,5,5948,0.25,22305.0,22623.61,-318.61,Cancelled,6
+ECO-00487,2026-09-16,CUST-0028,Hyderabad,Electronics,Laptop,Mobile App,UPI,1,31510,0.2,25208.0,18140.39,7067.61,Delivered,7
+ECO-00395,2026-09-17,CUST-0158,Bengaluru,Sports,Football,Store,Debit Card,2,1858,0.05,3530.2,2174.37,1355.83,Cancelled,4
+ECO-00621,2026-09-17,CUST-0174,Chennai,Sports,Yoga Mat,Marketplace,Cash on Delivery,5,7079,0.2,28316.0,20844.28,7471.72,Delivered,7
+ECO-00576,2026-09-17,CUST-0088,Hyderabad,Sports,Cricket Bat,Store,Net Banking,5,2858,0.05,13575.5,8326.82,5248.68,Delivered,4
+ECO-00360,2026-09-18,CUST-0161,Hyderabad,Beauty,Perfume,Marketplace,Debit Card,2,7926,0.2,12681.6,9205.12,3476.48,Shipped,3
+ECO-00465,2026-09-18,CUST-0149,Kolkata,Sports,Running Shoes,Marketplace,UPI,2,7252,0.2,11603.2,10139.48,1463.72,Cancelled,8
+ECO-00656,2026-09-18,CUST-0222,Nashik,Electronics,Laptop,Website,Debit Card,2,9948,0.05,18901.2,16182.27,2718.93,Cancelled,6
+ECO-00776,2026-09-18,CUST-0222,Thane,Fashion,Sneakers,Website,Net Banking,1,7189,0.25,5391.75,5934.22,-542.47,Returned,4
+ECO-00103,2026-09-18,CUST-0027,Nashik,Home,Cookware,Store,Cash on Delivery,3,6033,0.05,17194.05,11459.39,5734.66,Delivered,7
+ECO-00685,2026-09-18,CUST-0048,Hyderabad,Home,Lamp,Marketplace,Debit Card,3,6843,0.15,17449.65,12129.19,5320.46,Delivered,7
+ECO-00423,2026-09-20,CUST-0067,Chennai,Fashion,Handbag,Store,Net Banking,4,4483,0.25,13449.0,14038.07,-589.07,Shipped,3
+ECO-00354,2026-09-20,CUST-0074,Mumbai,Beauty,Moisturizer,Store,Cash on Delivery,5,474,0.15,2014.5,1619.31,395.19,Delivered,2
+ECO-00552,2026-09-21,CUST-0122,Chennai,Electronics,Smartphone,Marketplace,Debit Card,1,48769,0.15,41453.65,29248.42,12205.23,Returned,1
+ECO-00292,2026-09-23,CUST-0219,Bengaluru,Electronics,Smartwatch,Store,UPI,1,22104,0.2,17683.2,17993.89,-310.69,Shipped,5
+ECO-00102,2026-09-24,CUST-0104,Nagpur,Beauty,Shampoo,Marketplace,Net Banking,3,2121,0.2,5090.4,4762.07,328.33,Delivered,2
+ECO-00434,2026-09-27,CUST-0159,Bengaluru,Home,Cookware,Website,Credit Card,2,6767,0.15,11503.9,8411.88,3092.02,Cancelled,8
+ECO-00157,2026-09-28,CUST-0165,Pune,Fashion,T-Shirt,Store,Debit Card,1,2816,0.05,2675.2,2235.71,439.49,Cancelled,2
+ECO-00080,2026-09-30,CUST-0035,Bengaluru,Sports,Running Shoes,Mobile App,Credit Card,4,5041,0.05,19155.8,12872.92,6282.88,Returned,4
+ECO-00058,2026-09-30,CUST-0051,Nashik,Beauty,Moisturizer,Marketplace,Credit Card,5,6459,0.0,32295.0,25318.35,6976.65,Delivered,8
+ECO-00692,2026-10-03,CUST-0181,Thane,Fashion,T-Shirt,Mobile App,Credit Card,1,5313,0.05,5047.35,3420.55,1626.8,Returned,2
+ECO-00119,2026-10-03,CUST-0242,Pune,Sports,Running Shoes,Website,Credit Card,3,7726,0.1,20860.2,17007.09,3853.11,Delivered,3
+ECO-00590,2026-10-04,CUST-0044,Kolkata,Sports,Football,Website,Credit Card,4,8529,0.0,34116.0,21500.63,12615.37,Cancelled,7
+ECO-00642,2026-10-05,CUST-0047,Chennai,Electronics,Headphones,Store,Cash on Delivery,1,14192,0.15,12063.2,11932.1,131.1,Shipped,6
+ECO-00361,2026-10-05,CUST-0191,Hyderabad,Fashion,Handbag,Website,Debit Card,5,5545,0.0,27725.0,21897.51,5827.49,Cancelled,1
+ECO-00355,2026-10-07,CUST-0101,Pune,Sports,Football,Marketplace,Cash on Delivery,5,5086,0.25,19072.5,19155.09,-82.59,Delivered,6
+ECO-00298,2026-10-07,CUST-0144,Nagpur,Sports,Cricket Bat,Marketplace,Debit Card,5,2359,0.0,11795.0,8873.59,2921.41,Delivered,8
+ECO-00200,2026-10-08,CUST-0152,Mumbai,Home,Blender,Mobile App,Credit Card,4,8777,0.2,28086.4,24422.31,3664.09,Delivered,3
+ECO-00233,2026-10-08,CUST-0035,Mumbai,Fashion,Handbag,Store,Credit Card,4,677,0.1,2437.2,1874.64,562.56,Returned,6
+ECO-00682,2026-10-09,CUST-0217,Nagpur,Sports,Football,Website,Net Banking,4,927,0.05,3522.6,2964.29,558.31,Delivered,3
+ECO-00717,2026-10-10,CUST-0221,Hyderabad,Sports,Cricket Bat,Marketplace,UPI,2,1066,0.15,1812.2,1583.73,228.47,Shipped,5
+ECO-00544,2026-10-10,CUST-0025,Kolkata,Electronics,Headphones,Marketplace,UPI,4,54908,0.0,219632.0,133394.06,86237.94,Delivered,2
+ECO-00564,2026-10-11,CUST-0242,Kolkata,Sports,Football,Website,Net Banking,4,5324,0.1,19166.4,17457.84,1708.56,Shipped,1
+ECO-00757,2026-10-12,CUST-0195,Kolkata,Electronics,Headphones,Website,Cash on Delivery,5,37193,0.2,148772.0,131576.38,17195.62,Delivered,2
+ECO-00171,2026-10-12,CUST-0246,Nagpur,Home,Storage Rack,Marketplace,Net Banking,5,388,0.1,1746.0,1146.25,599.75,Delivered,3
+ECO-00793,2026-10-13,CUST-0177,Mumbai,Home,Cookware,Store,Cash on Delivery,5,850,0.15,3612.5,2908.51,703.99,Cancelled,7
+ECO-00062,2026-10-14,CUST-0104,Delhi,Beauty,Moisturizer,Store,Net Banking,2,980,0.0,1960.0,1158.78,801.22,Delivered,1
+ECO-00592,2026-10-15,CUST-0043,Thane,Sports,Football,Website,Cash on Delivery,2,8527,0.05,16201.3,11505.02,4696.28,Delivered,1
+ECO-00128,2026-10-15,CUST-0245,Nashik,Beauty,Moisturizer,Marketplace,UPI,4,1195,0.25,3585.0,3799.68,-214.68,Returned,4
+ECO-00428,2026-10-17,CUST-0208,Thane,Home,Lamp,Mobile App,UPI,2,4659,0.15,7920.3,6432.84,1487.46,Delivered,3
+ECO-00653,2026-10-17,CUST-0042,Pune,Beauty,Perfume,Marketplace,Cash on Delivery,4,6373,0.15,21668.2,17606.07,4062.13,Delivered,3
+ECO-00633,2026-10-17,CUST-0072,Hyderabad,Fashion,Jacket,Website,Credit Card,4,4136,0.1,14889.6,11180.32,3709.28,Delivered,4
+ECO-00645,2026-10-19,CUST-0095,Chennai,Electronics,Smartwatch,Marketplace,Net Banking,1,55034,0.05,52282.3,35706.99,16575.31,Returned,1
+ECO-00048,2026-10-19,CUST-0134,Mumbai,Beauty,Perfume,Marketplace,UPI,5,8374,0.2,33496.0,32202.07,1293.93,Delivered,2
+ECO-00528,2026-10-19,CUST-0122,Nashik,Fashion,T-Shirt,Website,Cash on Delivery,2,8509,0.2,13614.4,12807.68,806.72,Delivered,6
+ECO-00430,2026-10-19,CUST-0135,Nagpur,Sports,Yoga Mat,Website,Net Banking,3,3033,0.15,7734.15,5145.57,2588.58,Delivered,3
+ECO-00268,2026-10-19,CUST-0180,Mumbai,Home,Cookware,Website,Debit Card,4,8044,0.25,24132.0,27121.48,-2989.48,Delivered,8
+ECO-00262,2026-10-20,CUST-0221,Thane,Sports,Football,Marketplace,Cash on Delivery,5,6074,0.05,28851.5,21086.47,7765.03,Delivered,7
+ECO-00269,2026-10-22,CUST-0088,Delhi,Beauty,Perfume,Store,Debit Card,1,7980,0.2,6384.0,4838.35,1545.65,Delivered,8
+ECO-00014,2026-10-23,CUST-0226,Kolkata,Electronics,Laptop,Mobile App,Net Banking,1,33688,0.25,25266.0,25027.26,238.74,Delivered,6
+ECO-00379,2026-10-23,CUST-0225,Nagpur,Beauty,Shampoo,Marketplace,Net Banking,1,725,0.0,725.0,544.99,180.01,Returned,4
+ECO-00172,2026-10-25,CUST-0118,Nagpur,Home,Lamp,Website,Debit Card,2,629,0.1,1132.2,1044.23,87.97,Delivered,7
+ECO-00109,2026-10-26,CUST-0056,Thane,Sports,Dumbbells,Marketplace,Cash on Delivery,5,3214,0.15,13659.5,9350.5,4309.0,Cancelled,2
+ECO-00019,2026-10-26,CUST-0181,Thane,Home,Storage Rack,Marketplace,Net Banking,4,607,0.2,1942.4,1731.85,210.55,Cancelled,6
+ECO-00026,2026-10-26,CUST-0132,Mumbai,Fashion,Jacket,Mobile App,Debit Card,3,2400,0.0,7200.0,5581.71,1618.29,Cancelled,7
+ECO-00548,2026-10-26,CUST-0079,Pune,Home,Bedsheet,Mobile App,Cash on Delivery,4,8342,0.1,30031.2,24450.9,5580.3,Cancelled,6
+ECO-00132,2026-10-28,CUST-0138,Kolkata,Home,Storage Rack,Store,Debit Card,4,6332,0.25,18996.0,17784.41,1211.59,Delivered,6
+ECO-00480,2026-10-29,CUST-0227,Kolkata,Home,Bedsheet,Marketplace,Credit Card,4,8808,0.15,29947.2,21410.79,8536.41,Delivered,7
+ECO-00088,2026-10-29,CUST-0051,Hyderabad,Beauty,Face Wash,Website,Net Banking,2,5075,0.15,8627.5,7822.91,804.59,Delivered,5
+ECO-00734,2026-10-30,CUST-0173,Delhi,Electronics,Tablet,Store,UPI,3,57379,0.15,146316.45,135729.15,10587.3,Delivered,1
+ECO-00750,2026-10-30,CUST-0005,Kolkata,Home,Cookware,Marketplace,Cash on Delivery,1,5405,0.25,4053.75,4410.33,-356.58,Delivered,4
+ECO-00466,2026-10-31,CUST-0006,Nashik,Sports,Football,Website,Cash on Delivery,4,1583,0.05,6015.4,3895.98,2119.42,Cancelled,2
+ECO-00288,2026-10-31,CUST-0013,Nagpur,Fashion,T-Shirt,Mobile App,Debit Card,5,1786,0.0,8930.0,6731.85,2198.15,Delivered,6
+ECO-00051,2026-11-01,CUST-0140,Nagpur,Home,Cookware,Mobile App,Cash on Delivery,4,7473,0.0,29892.0,17258.96,12633.04,Shipped,4
+ECO-00516,2026-11-02,CUST-0158,Kolkata,Fashion,Jacket,Mobile App,Debit Card,5,8616,0.15,36618.0,29066.38,7551.62,Delivered,3
+ECO-00156,2026-11-02,CUST-0180,Pune,Sports,Dumbbells,Store,Credit Card,5,6814,0.1,30663.0,18880.61,11782.39,Delivered,5
